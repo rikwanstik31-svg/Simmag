@@ -1,0 +1,273 @@
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={theme:{extend:{"colors":{"error":"#ba1a1a","bg-subtle":"#F8FAFC","primary-fixed-dim":"#b4c5ff","inverse-primary":"#b4c5ff","secondary":"#565e74","on-secondary-fixed":"#131b2e","surface-container-high":"#dee8ff","outline-variant":"#c3c6d7","surface-dim":"#cfdaf2","primary-container":"#2563eb","surface-tint":"#0053db","tertiary-fixed-dim":"#ffb596","on-secondary":"#ffffff","surface-container-low":"#f0f3ff","on-surface":"#111c2d","on-tertiary-fixed-variant":"#7d2d00","background":"#f9f9ff","surface-container-lowest":"#ffffff","on-tertiary-container":"#ffede6","on-error-container":"#93000a","primary":"#004ac6","on-primary-container":"#eeefff","on-primary-fixed":"#00174b","surface-container-highest":"#d8e3fb","tertiary-fixed":"#ffdbcd","secondary-container":"#dae2fd","status-warning":"#F59E0B","on-primary-fixed-variant":"#003ea8","surface-container":"#e7eeff","on-error":"#ffffff","primary-fixed":"#dbe1ff","border-subtle":"#E2E8F0","on-secondary-fixed-variant":"#3f465c","secondary-fixed":"#dae2fd","on-tertiary":"#ffffff","outline":"#737686","inverse-surface":"#263143","on-background":"#111c2d","on-secondary-container":"#5c647a","status-danger":"#EF4444","status-info":"#3B82F6","on-surface-variant":"#434655","secondary-fixed-dim":"#bec6e0","error-container":"#ffdad6","tertiary-container":"#bc4800","tertiary":"#943700","surface-bright":"#f9f9ff","surface":"#f9f9ff","inverse-on-surface":"#ecf1ff","on-primary":"#ffffff","status-success":"#10B981","on-tertiary-fixed":"#360f00","surface-variant":"#d8e3fb"},"borderRadius":{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},"spacing":{"stack-gap":"1rem","sidebar-width":"260px","margin-mobile":"1rem","container-max":"1440px","gutter":"1.5rem"},"fontFamily":{"code-sm":["monospace"],"body-sm":["Inter"],"display-lg":["Inter"],"headline-md":["Inter"],"headline-xl":["Inter"],"headline-lg":["Inter"],"label-md":["Inter"],"body-lg":["Inter"],"body-md":["Inter"]},"fontSize":{"code-sm":["13px",{"lineHeight":"18px","fontWeight":"400"}],"body-sm":["14px",{"lineHeight":"20px","fontWeight":"400"}],"display-lg":["48px",{"lineHeight":"60px","letterSpacing":"-0.02em","fontWeight":"700"}],"headline-md":["24px",{"lineHeight":"32px","fontWeight":"600"}],"headline-xl":["36px",{"lineHeight":"44px","letterSpacing":"-0.02em","fontWeight":"700"}],"headline-lg":["30px",{"lineHeight":"38px","fontWeight":"600"}],"label-md":["14px",{"lineHeight":"20px","letterSpacing":"0.05em","fontWeight":"600"}],"body-lg":["18px",{"lineHeight":"28px","fontWeight":"400"}],"body-md":["16px",{"lineHeight":"24px","fontWeight":"400"}]}}}}</script><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/></head><body class="bg-background font-body-md text-on-surface"><aside class="fixed left-0 top-0 h-full w-sidebar-width bg-inverse-surface text-on-surface-variant z-50 flex flex-col overflow-y-auto"><div class="p-6 mb-4 flex items-center gap-3 border-b border-outline/20"><img alt="Logo" class="h-10 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AP1WRLtmxr3zWKSdBNMll8yam-AqBRdgyxs7ktgzZpHVhbIb4JhUn0d3-jmFQhBp2xTzIxUJnGY8udN4zZnlAHkf9BSZE1MDDMBcbPE9QjdWTV43ddEkpNg_oJjqtjbL5yn7Cj8n24kbfWXj5ScriUyIC_4Ck38NonlOIVdSLftmnP40SUsJZwamEfR8C-3QKQNtP_xeWKqRWlUBJTIQBP3MH3WfB_2qIAjl3snOQqs6B4jHiECgJeYDmEsqrnc"/><div class="flex flex-col"><span class="font-headline-md text-on-primary-fixed leading-tight tracking-tight">SIMMAG</span><span class="text-[10px] font-label-md uppercase tracking-wider text-primary-fixed-dim">STIK Indonesia Jaya</span></div></div><nav class="flex-1 px-4 py-4 space-y-1" data-active-classes="bg-primary text-on-primary rounded-xl"><a class="flex items-center px-4 py-3 rounded-xl transition-all duration-200 hover:bg-surface-variant/10 text-surface-container-lowest" data-path="dashboard" href="#"><span class="material-symbols-outlined mr-4">dashboard</span><span class="font-label-md">Dashboard</span></a><div class="py-2 px-4 text-[11px] font-bold uppercase tracking-widest text-outline-variant mt-4">Data Master</div><a class="flex items-center px-4 py-3 rounded-xl transition-all duration-200 hover:bg-surface-variant/10 text-surface-container-lowest" data-path="mahasiswa" href="#"><span class="material-symbols-outlined mr-4">group</span><span class="font-label-md">Mahasiswa</span></a><a class="flex items-center px-4 py-3 rounded-xl transition-all duration-200 hover:bg-surface-variant/10 text-surface-container-lowest" data-path="dosen" href="#"><span class="material-symbols-outlined mr-4">person_book</span><span class="font-label-md">Dosen</span></a><a class="flex items-center px-4 py-3 rounded-xl transition-all duration-200 hover:bg-surface-variant/10 text-surface-container-lowest" data-path="program-studi" href="#"><span class="material-symbols-outlined mr-4">school</span><span class="font-label-md">Program Studi</span></a><div class="py-2 px-4 text-[11px] font-bold uppercase tracking-widest text-outline-variant mt-4">Pelayanan</div><a class="flex items-center px-4 py-3 rounded-xl transition-all duration-200 hover:bg-surface-variant/10 text-surface-container-lowest" data-path="pengajuan" href="#"><span class="material-symbols-outlined mr-4">description</span><span class="font-label-md">Verifikasi Pengajuan</span></a><a class="flex items-center px-4 py-3 rounded-xl transition-all duration-200 hover:bg-surface-variant/10 text-surface-container-lowest" data-path="logbook" href="#"><span class="material-symbols-outlined mr-4">history_edu</span><span class="font-label-md">Verifikasi Logbook</span></a><div class="py-2 px-4 text-[11px] font-bold uppercase tracking-widest text-outline-variant mt-4">Control Panel</div><a class="flex items-center px-4 py-3 rounded-xl transition-all duration-200 hover:bg-surface-variant/10 text-surface-container-lowest" data-path="absensi" href="#"><span class="material-symbols-outlined mr-4">how_to_reg</span><span class="font-label-md">Monitoring Absensi</span></a><a class="flex items-center px-4 py-3 rounded-xl transition-all duration-200 hover:bg-surface-variant/10 text-surface-container-lowest" data-path="peta" href="#"><span class="material-symbols-outlined mr-4">map</span><span class="font-label-md">Peta Geofencing</span></a><a aria-current="page" class="flex items-center px-4 py-3 transition-all duration-200 bg-primary text-on-primary rounded-xl" data-path="settings" href="#"><span class="material-symbols-outlined mr-4">settings</span><span class="font-label-md">Pengaturan System</span></a></nav></aside><div class="pl-[260px]"><header class="fixed top-0 left-[260px] right-0 h-20 bg-surface/90 backdrop-blur-md z-40 border-b border-outline-variant/30 flex items-center px-8 justify-between"><div class="flex items-center bg-surface-container-low px-4 py-2 rounded-full w-96 border border-outline-variant/20 focus-within:border-primary transition-all"><span class="material-symbols-outlined text-outline">search</span><input class="bg-transparent border-none focus:ring-0 text-body-sm w-full ml-3 text-on-surface" placeholder="Cari data, mahasiswa, atau dokumen..." type="text"/></div><div class="flex items-center gap-6"><div class="relative p-2 rounded-full hover:bg-surface-container transition-colors cursor-pointer"><span class="material-symbols-outlined text-on-surface-variant">notifications</span><span class="absolute top-1.5 right-1.5 w-2.5 h-2.5 bg-error rounded-full border-2 border-surface"></span></div><div class="flex items-center gap-4 pl-6 border-l border-outline-variant/30"><div class="text-right"><p class="font-label-md text-on-surface leading-none">Admin Pusat</p><p class="text-[10px] font-bold uppercase text-primary tracking-wider mt-1">ADMINISTRATOR</p></div><img alt="Profile" class="w-10 h-10 rounded-full object-cover border-2 border-surface-container-highest" src="https://lh3.googleusercontent.com/aida/AP1WRLvLV9EIjIl0HCLIXgZK0jJiQGdDG3qqANzyuCvHw-ubhDnynP8uPkeiLCY0xUzfMQgGne_Ht07GljoCFyTqPwAo7Oh30ivl86e4l7kBgB7YI_umrEiqdAj77N5rqgIjAOseSyTB0-r9m0K_AUh5wMYWnrit88WxrWjcy9wP_bSwqHGNWGytO0tPVCrlSr1tBQKeQAYFgsr5duEzQKVyEy04Fc4-sRN_11TFDQqSrFpdZ9nv8nKohYjaIio"/></div></div></header><main class="relative pt-20 min-h-screen bg-bg-subtle p-gutter"><div class="flex flex-col w-full font-body-md text-on-surface">
+<!-- Header Section -->
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-10 gap-6">
+<div>
+<h1 class="font-display-lg text-on-surface mb-2">Manajemen Periode</h1>
+<p class="font-body-lg text-on-surface-variant max-w-2xl">Atur dan pantau jadwal pelaksanaan program magang mahasiswa STIK Indonesia Jaya.</p>
+</div>
+<div class="flex flex-col sm:flex-row gap-4 w-full md:w-auto">
+<div class="relative w-full sm:w-64">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-outline">calendar_month</span>
+<select class="w-full pl-12 pr-10 py-3 bg-surface-container-lowest text-on-surface font-body-sm rounded-xl appearance-none shadow-sm focus:outline-none focus:ring-2 focus:ring-primary transition-shadow cursor-pointer">
+<option value="">Semua Tahun Akademik</option>
+<option value="2024/2025">2024/2025</option>
+<option value="2023/2024">2023/2024</option>
+<option value="2022/2023">2022/2023</option>
+</select>
+<span class="material-symbols-outlined absolute right-4 top-1/2 -translate-y-1/2 text-outline pointer-events-none">expand_more</span>
+</div>
+<button class="group flex items-center justify-center gap-2 bg-primary text-on-primary px-6 py-3 rounded-xl font-label-md shadow-md shadow-primary/20 hover:shadow-lg hover:shadow-primary/30 transition-all active:shadow-inner shrink-0">
+<span class="material-symbols-outlined text-[20px] transition-transform group-hover:rotate-90">add</span>
+                Tambah Periode
+            </button>
+</div>
+</div>
+<!-- Stats Overview -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-10">
+<div class="bg-surface-container-lowest p-6 rounded-2xl shadow-sm relative overflow-hidden group">
+<div class="absolute -right-6 -top-6 w-24 h-24 bg-primary/5 rounded-full blur-xl group-hover:bg-primary/10 transition-colors"></div>
+<div class="flex justify-between items-start mb-4 relative z-10">
+<div class="w-12 h-12 bg-primary-container text-on-primary-container rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">event_available</span>
+</div>
+<span class="inline-flex items-center gap-1 text-status-success font-label-md bg-status-success/10 px-2 py-1 rounded-full text-xs">
+<span class="material-symbols-outlined text-[14px]">arrow_upward</span>
+                    1
+                </span>
+</div>
+<div class="relative z-10">
+<p class="font-label-md text-on-surface-variant uppercase tracking-wider mb-1">Periode Aktif</p>
+<p class="font-headline-xl text-on-surface">Genap 23/24</p>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-2xl shadow-sm relative overflow-hidden group">
+<div class="absolute -right-6 -top-6 w-24 h-24 bg-status-warning/5 rounded-full blur-xl group-hover:bg-status-warning/10 transition-colors"></div>
+<div class="flex justify-between items-start mb-4 relative z-10">
+<div class="w-12 h-12 bg-surface-variant text-on-surface-variant rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">groups</span>
+</div>
+</div>
+<div class="relative z-10">
+<p class="font-label-md text-on-surface-variant uppercase tracking-wider mb-1">Total Pendaftar</p>
+<div class="flex items-baseline gap-2">
+<p class="font-headline-xl text-on-surface">342</p>
+<p class="font-body-sm text-on-surface-variant">Mahasiswa</p>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-2xl shadow-sm relative overflow-hidden group">
+<div class="absolute -right-6 -top-6 w-24 h-24 bg-tertiary/5 rounded-full blur-xl group-hover:bg-tertiary/10 transition-colors"></div>
+<div class="flex justify-between items-start mb-4 relative z-10">
+<div class="w-12 h-12 bg-tertiary-container text-on-tertiary-container rounded-full flex items-center justify-center">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">hourglass_top</span>
+</div>
+<span class="inline-flex items-center gap-1 text-status-warning font-label-md bg-status-warning/10 px-2 py-1 rounded-full text-xs">
+                    5 Hari Lagi
+                </span>
+</div>
+<div class="relative z-10">
+<p class="font-label-md text-on-surface-variant uppercase tracking-wider mb-1">Batas Pendaftaran</p>
+<p class="font-headline-xl text-on-surface">15 Mar</p>
+</div>
+</div>
+</div>
+<!-- Data Table Section -->
+<div class="bg-surface-container-lowest rounded-2xl shadow-sm overflow-hidden flex flex-col w-full">
+<div class="p-6 border-b border-surface-variant flex justify-between items-center bg-surface-container-low/50">
+<h2 class="font-headline-md text-on-surface">Daftar Periode Magang</h2>
+<div class="flex gap-2">
+<button class="p-2 text-on-surface-variant hover:text-primary hover:bg-primary/5 rounded-full transition-colors" title="Refresh">
+<span class="material-symbols-outlined">refresh</span>
+</button>
+<button class="p-2 text-on-surface-variant hover:text-primary hover:bg-primary/5 rounded-full transition-colors" title="Filter">
+<span class="material-symbols-outlined">filter_list</span>
+</button>
+</div>
+</div>
+<div class="overflow-x-auto w-full">
+<table class="w-full text-left border-collapse min-w-[800px]">
+<thead>
+<tr class="bg-surface text-on-surface-variant font-label-md border-b border-surface-variant">
+<th class="px-6 py-4 font-semibold uppercase tracking-wider w-1/3">Nama Periode</th>
+<th class="px-6 py-4 font-semibold uppercase tracking-wider">Tanggal Pelaksanaan</th>
+<th class="px-6 py-4 font-semibold uppercase tracking-wider">Batas Pendaftaran</th>
+<th class="px-6 py-4 font-semibold uppercase tracking-wider text-center">Status</th>
+<th class="px-6 py-4 font-semibold uppercase tracking-wider text-right">Aksi</th>
+</tr>
+</thead>
+<tbody class="font-body-sm text-on-surface bg-surface-container-lowest">
+<!-- Row 1: Active -->
+<tr class="group hover:bg-surface-container-low/50 transition-colors border-b border-surface-variant/50 last:border-0 relative">
+<td class="px-6 py-5">
+<div class="absolute left-0 top-0 bottom-0 w-1 bg-primary scale-y-0 group-hover:scale-y-100 transition-transform origin-center"></div>
+<div class="flex flex-col">
+<span class="font-headline-md text-on-surface mb-1">Semester Genap</span>
+<div class="flex items-center gap-2">
+<span class="font-code-sm text-primary bg-primary/10 px-2 py-0.5 rounded text-xs">2023/2024</span>
+<span class="text-on-surface-variant text-xs flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">groups</span> 342</span>
+</div>
+</div>
+</td>
+<td class="px-6 py-5 align-top">
+<div class="flex items-center gap-3">
+<div class="flex flex-col">
+<span class="text-on-surface font-medium">01 Apr 2024</span>
+<span class="text-on-surface-variant text-xs">Mulai</span>
+</div>
+<span class="material-symbols-outlined text-outline-variant text-[16px]">arrow_forward</span>
+<div class="flex flex-col">
+<span class="text-on-surface font-medium">30 Jun 2024</span>
+<span class="text-on-surface-variant text-xs">Selesai</span>
+</div>
+</div>
+<div class="w-full bg-surface-variant h-1.5 rounded-full mt-3 overflow-hidden">
+<div class="bg-primary h-full rounded-full" style="width: 15%"></div>
+</div>
+</td>
+<td class="px-6 py-5 align-top">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-status-warning text-[18px]">calendar_today</span>
+<span class="font-medium">15 Mar 2024</span>
+</div>
+<p class="text-xs text-status-warning mt-1 ml-6">Tutup dalam 5 hari</p>
+</td>
+<td class="px-6 py-5 text-center align-top">
+<span class="inline-flex items-center gap-1.5 bg-status-success/10 text-status-success font-label-md px-3 py-1.5 rounded-full">
+<span class="w-1.5 h-1.5 bg-status-success rounded-full animate-pulse"></span>
+                                Aktif
+                            </span>
+</td>
+<td class="px-6 py-5 text-right align-top">
+<div class="flex justify-end gap-2">
+<button class="p-2 text-on-surface-variant hover:text-primary hover:bg-primary/10 rounded-full transition-colors" title="Edit">
+<span class="material-symbols-outlined text-[20px]">edit</span>
+</button>
+<button class="p-2 text-on-surface-variant hover:text-on-surface hover:bg-surface-variant rounded-full transition-colors" title="Detail">
+<span class="material-symbols-outlined text-[20px]">chevron_right</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 2: Upcoming -->
+<tr class="group hover:bg-surface-container-low/50 transition-colors border-b border-surface-variant/50 last:border-0">
+<td class="px-6 py-5">
+<div class="flex flex-col">
+<span class="font-headline-md text-on-surface mb-1">Semester Ganjil</span>
+<div class="flex items-center gap-2">
+<span class="font-code-sm text-on-surface-variant bg-surface-variant px-2 py-0.5 rounded text-xs">2024/2025</span>
+<span class="text-on-surface-variant text-xs flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">groups</span> 0</span>
+</div>
+</div>
+</td>
+<td class="px-6 py-5 align-top">
+<div class="flex items-center gap-3">
+<div class="flex flex-col">
+<span class="text-on-surface font-medium">01 Sep 2024</span>
+<span class="text-on-surface-variant text-xs">Mulai</span>
+</div>
+<span class="material-symbols-outlined text-outline-variant text-[16px]">arrow_forward</span>
+<div class="flex flex-col">
+<span class="text-on-surface font-medium">30 Nov 2024</span>
+<span class="text-on-surface-variant text-xs">Selesai</span>
+</div>
+</div>
+</td>
+<td class="px-6 py-5 align-top">
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px]">calendar_today</span>
+<span>15 Ags 2024</span>
+</div>
+</td>
+<td class="px-6 py-5 text-center align-top">
+<span class="inline-flex items-center gap-1.5 bg-surface-variant text-on-surface-variant font-label-md px-3 py-1.5 rounded-full">
+<span class="material-symbols-outlined text-[14px]">schedule</span>
+                                Mendatang
+                            </span>
+</td>
+<td class="px-6 py-5 text-right align-top">
+<div class="flex justify-end gap-2">
+<button class="p-2 text-on-surface-variant hover:text-primary hover:bg-primary/10 rounded-full transition-colors" title="Edit">
+<span class="material-symbols-outlined text-[20px]">edit</span>
+</button>
+<button class="p-2 text-on-surface-variant hover:text-on-surface hover:bg-surface-variant rounded-full transition-colors" title="Detail">
+<span class="material-symbols-outlined text-[20px]">chevron_right</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 3: Inactive/Past -->
+<tr class="group hover:bg-surface-container-low/50 transition-colors border-b border-surface-variant/50 last:border-0 opacity-75">
+<td class="px-6 py-5">
+<div class="flex flex-col">
+<span class="font-headline-md text-on-surface-variant mb-1 line-through decoration-outline-variant">Semester Ganjil</span>
+<div class="flex items-center gap-2">
+<span class="font-code-sm text-on-surface-variant bg-surface-variant px-2 py-0.5 rounded text-xs">2023/2024</span>
+<span class="text-on-surface-variant text-xs flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">groups</span> 285</span>
+</div>
+</div>
+</td>
+<td class="px-6 py-5 align-top text-on-surface-variant">
+<div class="flex items-center gap-3">
+<div class="flex flex-col">
+<span>01 Sep 2023</span>
+</div>
+<span class="material-symbols-outlined text-outline-variant text-[16px]">arrow_forward</span>
+<div class="flex flex-col">
+<span>30 Nov 2023</span>
+</div>
+</div>
+</td>
+<td class="px-6 py-5 align-top text-on-surface-variant">
+                            15 Ags 2023
+                        </td>
+<td class="px-6 py-5 text-center align-top">
+<span class="inline-flex items-center gap-1.5 bg-surface-container-highest text-on-surface-variant font-label-md px-3 py-1.5 rounded-full">
+<span class="material-symbols-outlined text-[14px]">check_circle</span>
+                                Selesai
+                            </span>
+</td>
+<td class="px-6 py-5 text-right align-top">
+<div class="flex justify-end gap-2">
+<button class="p-2 text-on-surface-variant hover:text-on-surface hover:bg-surface-variant rounded-full transition-colors" title="Laporan">
+<span class="material-symbols-outlined text-[20px]">assessment</span>
+</button>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Pagination -->
+<div class="p-4 border-t border-surface-variant flex items-center justify-between bg-surface-container-lowest">
+<span class="text-on-surface-variant font-body-sm">Menampilkan 1-3 dari 12 periode</span>
+<div class="flex gap-1">
+<button class="w-8 h-8 flex items-center justify-center rounded-lg text-on-surface-variant hover:bg-surface-variant transition-colors disabled:opacity-50" disabled="">
+<span class="material-symbols-outlined text-[20px]">chevron_left</span>
+</button>
+<button class="w-8 h-8 flex items-center justify-center rounded-lg bg-primary text-on-primary font-label-md shadow-sm">1</button>
+<button class="w-8 h-8 flex items-center justify-center rounded-lg text-on-surface hover:bg-surface-variant transition-colors font-label-md">2</button>
+<button class="w-8 h-8 flex items-center justify-center rounded-lg text-on-surface hover:bg-surface-variant transition-colors font-label-md">3</button>
+<span class="w-8 h-8 flex items-center justify-center text-on-surface-variant">...</span>
+<button class="w-8 h-8 flex items-center justify-center rounded-lg text-on-surface-variant hover:bg-surface-variant transition-colors">
+<span class="material-symbols-outlined text-[20px]">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<script>
+    // Micro-interaction for the add button ripple effect (if desired, simplified here)
+    const btn = document.querySelector('button.bg-primary');
+    if(btn) {
+        btn.addEventListener('mousedown', function(e) {
+            this.classList.add('scale-[0.98]');
+        });
+        btn.addEventListener('mouseup', function(e) {
+            this.classList.remove('scale-[0.98]');
+        });
+        btn.addEventListener('mouseleave', function(e) {
+            this.classList.remove('scale-[0.98]');
+        });
+    }
+</script></main></div></body></html>

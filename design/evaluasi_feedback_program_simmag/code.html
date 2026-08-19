@@ -1,0 +1,333 @@
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={theme:{extend:{"colors":{"secondary-container":"#dae2fd","surface-container-high":"#dee8ff","on-primary-fixed-variant":"#003ea8","status-warning":"#F59E0B","tertiary-fixed":"#ffdbcd","surface-variant":"#d8e3fb","on-tertiary-container":"#ffede6","surface-bright":"#f9f9ff","inverse-surface":"#263143","surface-container-low":"#f0f3ff","outline":"#737686","on-tertiary-fixed-variant":"#7d2d00","surface-container":"#e7eeff","surface-container-lowest":"#ffffff","border-subtle":"#E2E8F0","on-secondary-fixed-variant":"#3f465c","on-tertiary":"#ffffff","on-surface":"#111c2d","on-secondary-fixed":"#131b2e","background":"#f9f9ff","error":"#ba1a1a","on-background":"#111c2d","secondary-fixed-dim":"#bec6e0","tertiary-fixed-dim":"#ffb596","on-primary-fixed":"#00174b","inverse-on-surface":"#ecf1ff","secondary-fixed":"#dae2fd","primary":"#004ac6","on-error":"#ffffff","status-info":"#3B82F6","surface-container-highest":"#d8e3fb","on-primary-container":"#eeefff","primary-fixed":"#dbe1ff","status-success":"#10B981","outline-variant":"#c3c6d7","on-primary":"#ffffff","on-secondary-container":"#5c647a","status-danger":"#EF4444","on-error-container":"#93000a","inverse-primary":"#b4c5ff","tertiary":"#943700","on-secondary":"#ffffff","error-container":"#ffdad6","tertiary-container":"#bc4800","on-tertiary-fixed":"#360f00","surface-dim":"#cfdaf2","surface-tint":"#0053db","surface":"#f9f9ff","bg-subtle":"#F8FAFC","secondary":"#565e74","on-surface-variant":"#434655","primary-fixed-dim":"#b4c5ff","primary-container":"#2563eb"},"borderRadius":{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},"spacing":{"margin-mobile":"1rem","sidebar-width":"260px","gutter":"1.5rem","container-max":"1440px","stack-gap":"1rem"},"fontFamily":{"code-sm":["monospace"],"headline-lg":["Inter"],"headline-md":["Inter"],"headline-xl":["Inter"],"display-lg":["Inter"],"body-sm":["Inter"],"body-lg":["Inter"],"label-md":["Inter"],"body-md":["Inter"]},"fontSize":{"code-sm":["13px",{"lineHeight":"18px","fontWeight":"400"}],"headline-lg":["30px",{"lineHeight":"38px","fontWeight":"600"}],"headline-md":["24px",{"lineHeight":"32px","fontWeight":"600"}],"headline-xl":["36px",{"lineHeight":"44px","letterSpacing":"-0.02em","fontWeight":"700"}],"display-lg":["48px",{"lineHeight":"60px","letterSpacing":"-0.02em","fontWeight":"700"}],"body-sm":["14px",{"lineHeight":"20px","fontWeight":"400"}],"body-lg":["18px",{"lineHeight":"28px","fontWeight":"400"}],"label-md":["14px",{"lineHeight":"20px","letterSpacing":"0.05em","fontWeight":"600"}],"body-md":["16px",{"lineHeight":"24px","fontWeight":"400"}]}}}}</script><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/></head><body class="bg-background font-body-md text-on-surface"><aside class="fixed left-0 top-0 h-full w-sidebar-width bg-inverse-surface text-on-surface-variant z-50 flex flex-col overflow-y-auto"><div class="p-6 mb-4 flex items-center gap-3 border-b border-outline/20"><img alt="Logo" class="h-10 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AP1WRLtmxr3zWKSdBNMll8yam-AqBRdgyxs7ktgzZpHVhbIb4JhUn0d3-jmFQhBp2xTzIxUJnGY8udN4zZnlAHkf9BSZE1MDDMBcbPE9QjdWTV43ddEkpNg_oJjqtjbL5yn7Cj8n24kbfWXj5ScriUyIC_4Ck38NonlOIVdSLftmnP40SUsJZwamEfR8C-3QKQNtP_xeWKqRWlUBJTIQBP3MH3WfB_2qIAjl3snOQqs6B4jHiECgJeYDmEsqrnc"/><div class="flex flex-col"><span class="font-headline-md text-on-primary-fixed leading-tight tracking-tight">SIMMAG</span><span class="text-[10px] font-label-md uppercase tracking-wider text-primary-fixed-dim">STIK Indonesia Jaya</span></div></div><nav class="flex-1 px-4 py-4 space-y-1" data-active-classes="bg-primary text-on-primary rounded-xl"><a class="flex items-center px-4 py-3 rounded-xl transition-all duration-200 hover:bg-surface-variant/10 text-surface-container-lowest" data-path="dashboard" href="#"><span class="material-symbols-outlined mr-4">dashboard</span><span class="font-label-md">Dashboard</span></a><div class="py-2 px-4 text-[11px] font-bold uppercase tracking-widest text-outline-variant mt-4">Monitoring &amp; Bimbingan</div><a class="flex items-center px-4 py-3 rounded-xl transition-all duration-200 hover:bg-surface-variant/10 text-surface-container-lowest" data-path="bimbingan-online" href="#"><span class="material-symbols-outlined mr-4">forum</span><span class="font-label-md">Bimbingan Online</span></a><a aria-current="page" class="flex items-center px-4 py-3 transition-all duration-200 bg-primary text-on-primary rounded-xl" data-path="kunjungan-dosen" href="#"><span class="material-symbols-outlined mr-4">person_pin_circle</span><span class="font-label-md">Kunjungan Dosen</span></a><a class="flex items-center px-4 py-3 rounded-xl transition-all duration-200 hover:bg-surface-variant/10 text-surface-container-lowest" data-path="logbook" href="#"><span class="material-symbols-outlined mr-4">history_edu</span><span class="font-label-md">Verifikasi Logbook</span></a><div class="py-2 px-4 text-[11px] font-bold uppercase tracking-widest text-outline-variant mt-4">Control Panel</div><a class="flex items-center px-4 py-3 rounded-xl transition-all duration-200 hover:bg-surface-variant/10 text-surface-container-lowest" data-path="absensi" href="#"><span class="material-symbols-outlined mr-4">how_to_reg</span><span class="font-label-md">Monitoring Absensi</span></a><a class="flex items-center px-4 py-3 rounded-xl transition-all duration-200 hover:bg-surface-variant/10 text-surface-container-lowest" data-path="early-warning-system" href="#"><span class="material-symbols-outlined mr-4">warning_amber</span><span class="font-label-md">Early Warning System</span></a><a class="flex items-center px-4 py-3 rounded-xl transition-all duration-200 hover:bg-surface-variant/10 text-surface-container-lowest" data-path="peta" href="#"><span class="material-symbols-outlined mr-4">map</span><span class="font-label-md">Peta Geofencing</span></a><div class="py-2 px-4 text-[11px] font-bold uppercase tracking-widest text-outline-variant mt-4">Sistem</div><a class="flex items-center px-4 py-3 rounded-xl transition-all duration-200 hover:bg-surface-variant/10 text-surface-container-lowest" data-path="mahasiswa" href="#"><span class="material-symbols-outlined mr-4">group</span><span class="font-label-md">Data Mahasiswa</span></a><a class="flex items-center px-4 py-3 rounded-xl transition-all duration-200 hover:bg-surface-variant/10 text-surface-container-lowest" data-path="settings" href="#"><span class="material-symbols-outlined mr-4">settings</span><span class="font-label-md">Pengaturan</span></a></nav></aside><div class="pl-[260px]"><header class="fixed top-0 left-[260px] right-0 h-20 bg-surface/90 backdrop-blur-md z-40 border-b border-outline-variant/30 flex items-center px-8 justify-between"><div class="flex items-center bg-surface-container-low px-4 py-2 rounded-full w-96 border border-outline-variant/20 focus-within:border-primary transition-all"><span class="material-symbols-outlined text-outline">search</span><input class="bg-transparent border-none focus:ring-0 text-body-sm w-full ml-3 text-on-surface" placeholder="Cari bimbingan, mahasiswa, atau lokasi..." type="text"/></div><div class="flex items-center gap-6"><div class="relative p-2 rounded-full hover:bg-surface-container transition-colors cursor-pointer"><span class="material-symbols-outlined text-on-surface-variant">notifications</span><span class="absolute top-1.5 right-1.5 w-2.5 h-2.5 bg-error rounded-full border-2 border-surface"></span></div><div class="flex items-center gap-4 pl-6 border-l border-outline-variant/30"><div class="text-right"><p class="font-label-md text-on-surface leading-none">Admin Pusat</p><p class="text-[10px] font-bold uppercase text-primary tracking-wider mt-1">ADMINISTRATOR</p></div><img alt="Profile" class="w-10 h-10 rounded-full object-cover border-2 border-surface-container-highest" src="https://lh3.googleusercontent.com/aida/AP1WRLvLV9EIjIl0HCLIXgZK0jJiQGdDG3qqANzyuCvHw-ubhDnynP8uPkeiLCY0xUzfMQgGne_Ht07GljoCFyTqPwAo7Oh30ivl86e4l7kBgB7YI_umrEiqdAj77N5rqgIjAOseSyTB0-r9m0K_AUh5wMYWnrit88WxrWjcy9wP_bSwqHGNWGytO0tPVCrlSr1tBQKeQAYFgsr5duEzQKVyEy04Fc4-sRN_11TFDQqSrFpdZ9nv8nKohYjaIio"/></div></div></header><main class="relative pt-20 min-h-screen bg-bg-subtle p-gutter"><div class="flex flex-col w-full">
+<div class="mb-10 flex flex-col md:flex-row gap-6 justify-between items-start">
+<div class="flex flex-col">
+<h1 class="font-display-lg text-display-lg text-on-surface mb-2">Evaluasi Program</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
+        Monitor tingkat kepuasan dan kualitas program magang secara keseluruhan melalui data evaluasi dari mahasiswa dan mitra.
+      </p>
+</div>
+<div class="flex flex-col gap-2 items-end">
+<div class="inline-flex rounded-full bg-surface-container-high p-1">
+<button class="px-4 py-2 rounded-full bg-primary text-on-primary font-label-md text-label-md transition-all shadow-sm">
+          Ringkasan
+        </button>
+<button class="px-4 py-2 rounded-full text-on-surface-variant hover:text-on-surface font-label-md text-label-md transition-all">
+          Mahasiswa
+        </button>
+<button class="px-4 py-2 rounded-full text-on-surface-variant hover:text-on-surface font-label-md text-label-md transition-all">
+          Mitra
+        </button>
+</div>
+<div class="flex items-center gap-2 mt-2">
+<span class="text-on-surface-variant font-body-sm text-body-sm">Periode:</span>
+<button class="flex items-center gap-1 font-label-md text-label-md text-primary hover:text-on-primary-fixed-variant transition-colors bg-surface-container px-3 py-1.5 rounded-lg">
+          Semester Ganjil 2023/2024
+          <span class="material-symbols-outlined text-[18px]">expand_more</span>
+</button>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 mb-10">
+<div class="bg-surface-container-lowest p-6 rounded-2xl shadow-sm hover:shadow-md transition-shadow relative overflow-hidden group">
+<div class="absolute -right-6 -top-6 w-24 h-24 bg-primary/10 rounded-full blur-2xl group-hover:bg-primary/20 transition-all"></div>
+<div class="flex items-center gap-4 mb-4">
+<div class="w-12 h-12 rounded-xl bg-primary/10 flex items-center justify-center text-primary">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Indeks Mahasiswa</p>
+<div class="flex items-baseline gap-2">
+<span class="font-headline-xl text-headline-xl text-on-surface">4.8</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">/ 5.0</span>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between mt-4 border-t border-surface-variant pt-4">
+<span class="font-body-sm text-body-sm text-on-surface-variant">420 Responden</span>
+<span class="inline-flex items-center gap-1 text-status-success font-label-md text-label-md">
+<span class="material-symbols-outlined text-[16px]">trending_up</span>
+          +0.2
+        </span>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-2xl shadow-sm hover:shadow-md transition-shadow relative overflow-hidden group">
+<div class="absolute -right-6 -top-6 w-24 h-24 bg-secondary/10 rounded-full blur-2xl group-hover:bg-secondary/20 transition-all"></div>
+<div class="flex items-center gap-4 mb-4">
+<div class="w-12 h-12 rounded-xl bg-secondary-container flex items-center justify-center text-on-secondary-container">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">handshake</span>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Indeks Mitra</p>
+<div class="flex items-baseline gap-2">
+<span class="font-headline-xl text-headline-xl text-on-surface">4.6</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">/ 5.0</span>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between mt-4 border-t border-surface-variant pt-4">
+<span class="font-body-sm text-body-sm text-on-surface-variant">85 Responden</span>
+<span class="inline-flex items-center gap-1 text-status-success font-label-md text-label-md">
+<span class="material-symbols-outlined text-[16px]">trending_up</span>
+          +0.4
+        </span>
+</div>
+</div>
+<div class="bg-surface-container-lowest p-6 rounded-2xl shadow-sm hover:shadow-md transition-shadow relative overflow-hidden group">
+<div class="absolute -right-6 -top-6 w-24 h-24 bg-status-info/10 rounded-full blur-2xl group-hover:bg-status-info/20 transition-all"></div>
+<div class="flex items-center gap-4 mb-4">
+<div class="w-12 h-12 rounded-xl bg-status-info/10 flex items-center justify-center text-status-info">
+<span class="material-symbols-outlined" style="font-variation-settings: 'FILL' 1;">fact_check</span>
+</div>
+<div>
+<p class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Partisipasi</p>
+<div class="flex items-baseline gap-2">
+<span class="font-headline-xl text-headline-xl text-on-surface">94%</span>
+</div>
+</div>
+</div>
+<div class="flex items-center justify-between mt-4 border-t border-surface-variant pt-4">
+<span class="font-body-sm text-body-sm text-on-surface-variant">Tingkat Pengisian</span>
+<span class="inline-flex items-center gap-1 text-status-warning font-label-md text-label-md">
+<span class="material-symbols-outlined text-[16px]">trending_flat</span>
+          0%
+        </span>
+</div>
+</div>
+<div class="bg-primary p-6 rounded-2xl shadow-md hover:shadow-lg transition-shadow relative overflow-hidden group text-on-primary">
+<div class="absolute -right-6 -top-6 w-24 h-24 bg-surface-container-lowest/20 rounded-full blur-xl transition-all"></div>
+<div class="absolute bottom-0 right-0 opacity-20 pointer-events-none">
+<svg fill="none" height="120" viewbox="0 0 100 100" width="120" xmlns="http://www.w3.org/2000/svg">
+<path d="M50 0L63.5136 36.4864L100 50L63.5136 63.5136L50 100L36.4864 63.5136L0 50L36.4864 36.4864L50 0Z" fill="currentColor"></path>
+</svg>
+</div>
+<h3 class="font-headline-md text-headline-md mb-2">Unduh Laporan</h3>
+<p class="font-body-sm text-body-sm opacity-90 mb-6 max-w-[80%]">Cetak laporan evaluasi lengkap dalam format PDF untuk keperluan akreditasi.</p>
+<button class="w-full py-3 bg-surface-container-lowest text-primary font-label-md text-label-md rounded-xl hover:bg-surface-container-low transition-colors shadow-sm flex items-center justify-center gap-2">
+<span class="material-symbols-outlined">download</span>
+        Export PDF
+      </button>
+</div>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-6 mb-10">
+<div class="lg:col-span-2 bg-surface-container-lowest rounded-2xl shadow-sm p-6">
+<div class="flex justify-between items-center mb-8">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">Distribusi Kepuasan</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Berdasarkan kategori penilaian (Skala 1-5)</p>
+</div>
+<div class="flex gap-2">
+<div class="flex items-center gap-2">
+<div class="w-3 h-3 rounded-sm bg-primary"></div>
+<span class="font-label-md text-label-md text-on-surface-variant">Mahasiswa</span>
+</div>
+<div class="flex items-center gap-2 ml-4">
+<div class="w-3 h-3 rounded-sm bg-secondary"></div>
+<span class="font-label-md text-label-md text-on-surface-variant">Mitra</span>
+</div>
+</div>
+</div>
+<div class="relative h-64 w-full flex items-end justify-between px-4 pb-8 border-b border-surface-variant">
+<div class="w-full absolute left-0 bottom-8 border-t border-surface-variant/50 border-dashed" style="bottom: 85%"></div>
+<div class="w-full absolute left-0 bottom-8 border-t border-surface-variant/50 border-dashed" style="bottom: 65%"></div>
+<div class="w-full absolute left-0 bottom-8 border-t border-surface-variant/50 border-dashed" style="bottom: 45%"></div>
+<div class="w-full absolute left-0 bottom-8 border-t border-surface-variant/50 border-dashed" style="bottom: 25%"></div>
+<div class="flex flex-col items-center gap-2 z-10 w-1/5">
+<div class="flex items-end gap-1 w-full justify-center h-48">
+<div class="w-8 bg-primary rounded-t-md hover:opacity-90 transition-opacity" style="height: 95%;" title="Mahasiswa: 4.8"></div>
+<div class="w-8 bg-secondary rounded-t-md hover:opacity-90 transition-opacity" style="height: 90%;" title="Mitra: 4.5"></div>
+</div>
+<span class="font-label-md text-label-md text-on-surface text-center whitespace-nowrap">Fasilitas</span>
+</div>
+<div class="flex flex-col items-center gap-2 z-10 w-1/5">
+<div class="flex items-end gap-1 w-full justify-center h-48">
+<div class="w-8 bg-primary rounded-t-md hover:opacity-90 transition-opacity" style="height: 85%;" title="Mahasiswa: 4.2"></div>
+<div class="w-8 bg-secondary rounded-t-md hover:opacity-90 transition-opacity" style="height: 95%;" title="Mitra: 4.8"></div>
+</div>
+<span class="font-label-md text-label-md text-on-surface text-center whitespace-nowrap">Bimbingan</span>
+</div>
+<div class="flex flex-col items-center gap-2 z-10 w-1/5">
+<div class="flex items-end gap-1 w-full justify-center h-48">
+<div class="w-8 bg-primary rounded-t-md hover:opacity-90 transition-opacity" style="height: 70%;" title="Mahasiswa: 3.5"></div>
+<div class="w-8 bg-secondary rounded-t-md hover:opacity-90 transition-opacity" style="height: 80%;" title="Mitra: 4.0"></div>
+</div>
+<span class="font-label-md text-label-md text-on-surface text-center whitespace-nowrap">Materi</span>
+</div>
+<div class="flex flex-col items-center gap-2 z-10 w-1/5">
+<div class="flex items-end gap-1 w-full justify-center h-48">
+<div class="w-8 bg-primary rounded-t-md hover:opacity-90 transition-opacity" style="height: 90%;" title="Mahasiswa: 4.5"></div>
+<div class="w-8 bg-secondary rounded-t-md hover:opacity-90 transition-opacity" style="height: 85%;" title="Mitra: 4.2"></div>
+</div>
+<span class="font-label-md text-label-md text-on-surface text-center whitespace-nowrap">Soft Skill</span>
+</div>
+<div class="flex flex-col items-center gap-2 z-10 w-1/5">
+<div class="flex items-end gap-1 w-full justify-center h-48">
+<div class="w-8 bg-primary rounded-t-md hover:opacity-90 transition-opacity" style="height: 98%;" title="Mahasiswa: 4.9"></div>
+<div class="w-8 bg-secondary rounded-t-md hover:opacity-90 transition-opacity" style="height: 92%;" title="Mitra: 4.6"></div>
+</div>
+<span class="font-label-md text-label-md text-on-surface text-center whitespace-nowrap">Relevansi</span>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-lowest rounded-2xl shadow-sm p-6 flex flex-col">
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-1">Top Mitra</h2>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-6">Berdasarkan rating rata-rata mahasiswa</p>
+<div class="flex flex-col gap-4 flex-grow">
+<div class="flex items-center gap-4 p-3 rounded-xl hover:bg-surface-container-low transition-colors group cursor-pointer border border-transparent hover:border-outline-variant/30">
+<div class="w-10 h-10 rounded-full bg-status-warning/10 text-status-warning flex items-center justify-center font-headline-md text-headline-md">
+            1
+          </div>
+<div class="flex-grow min-w-0">
+<h4 class="font-label-md text-label-md text-on-surface truncate group-hover:text-primary transition-colors">PT Teknologi Nusantara</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">Jakarta Selatan</p>
+</div>
+<div class="flex items-center gap-1 bg-surface px-2 py-1 rounded-md">
+<span class="material-symbols-outlined text-[16px] text-status-warning" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-md text-label-md text-on-surface">4.9</span>
+</div>
+</div>
+<div class="flex items-center gap-4 p-3 rounded-xl hover:bg-surface-container-low transition-colors group cursor-pointer border border-transparent hover:border-outline-variant/30">
+<div class="w-10 h-10 rounded-full bg-surface-variant text-on-surface-variant flex items-center justify-center font-headline-md text-headline-md">
+            2
+          </div>
+<div class="flex-grow min-w-0">
+<h4 class="font-label-md text-label-md text-on-surface truncate group-hover:text-primary transition-colors">RS Cipta Medika</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">Bandung</p>
+</div>
+<div class="flex items-center gap-1 bg-surface px-2 py-1 rounded-md">
+<span class="material-symbols-outlined text-[16px] text-status-warning" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-md text-label-md text-on-surface">4.8</span>
+</div>
+</div>
+<div class="flex items-center gap-4 p-3 rounded-xl hover:bg-surface-container-low transition-colors group cursor-pointer border border-transparent hover:border-outline-variant/30">
+<div class="w-10 h-10 rounded-full bg-tertiary/10 text-tertiary flex items-center justify-center font-headline-md text-headline-md">
+            3
+          </div>
+<div class="flex-grow min-w-0">
+<h4 class="font-label-md text-label-md text-on-surface truncate group-hover:text-primary transition-colors">Bank Makmur Jaya</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">Surabaya</p>
+</div>
+<div class="flex items-center gap-1 bg-surface px-2 py-1 rounded-md">
+<span class="material-symbols-outlined text-[16px] text-status-warning" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-md text-label-md text-on-surface">4.7</span>
+</div>
+</div>
+<div class="flex items-center gap-4 p-3 rounded-xl hover:bg-surface-container-low transition-colors group cursor-pointer border border-transparent hover:border-outline-variant/30">
+<div class="w-10 h-10 rounded-full bg-surface-container text-on-surface-variant flex items-center justify-center font-label-md text-label-md">
+            4
+          </div>
+<div class="flex-grow min-w-0">
+<h4 class="font-label-md text-label-md text-on-surface truncate group-hover:text-primary transition-colors">Dinas Kesehatan Prov.</h4>
+<p class="font-body-sm text-body-sm text-on-surface-variant truncate">Semarang</p>
+</div>
+<div class="flex items-center gap-1 bg-surface px-2 py-1 rounded-md">
+<span class="material-symbols-outlined text-[16px] text-status-warning" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="font-label-md text-label-md text-on-surface">4.5</span>
+</div>
+</div>
+</div>
+<button class="w-full mt-4 py-2 text-primary font-label-md text-label-md hover:bg-surface-container rounded-lg transition-colors">
+        Lihat Semua Mitra
+      </button>
+</div>
+</div>
+<div class="bg-surface-container-lowest rounded-2xl shadow-sm p-8 relative overflow-hidden">
+<div class="absolute -left-32 -bottom-32 w-64 h-64 bg-primary/5 rounded-full blur-3xl"></div>
+<div class="absolute top-0 right-12 w-32 h-32 bg-secondary/5 rounded-full blur-2xl"></div>
+<div class="flex justify-between items-end mb-8 relative z-10">
+<div>
+<div class="inline-flex items-center gap-2 px-3 py-1 bg-tertiary-container/10 text-tertiary rounded-full mb-3">
+<span class="material-symbols-outlined text-[14px]">format_quote</span>
+<span class="font-label-md text-label-md text-[12px] uppercase tracking-wider">Wall of Feedback</span>
+</div>
+<h2 class="font-headline-xl text-headline-xl text-on-surface">Umpan Balik Kualitatif</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mt-2 max-w-2xl">Suara langsung dari mahasiswa dan mitra magang terkait pengalaman pelaksanaan program semester ini.</p>
+</div>
+<div class="hidden md:flex gap-2">
+<button class="w-10 h-10 rounded-full border border-surface-variant flex items-center justify-center text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors">
+<span class="material-symbols-outlined">arrow_back</span>
+</button>
+<button class="w-10 h-10 rounded-full border border-surface-variant flex items-center justify-center text-on-surface-variant hover:bg-surface-container hover:text-on-surface transition-colors">
+<span class="material-symbols-outlined">arrow_forward</span>
+</button>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 relative z-10">
+<div class="bg-surface p-6 rounded-2xl hover:-translate-y-1 transition-transform duration-300">
+<div class="flex justify-between items-start mb-4">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-primary-container text-on-primary-container flex items-center justify-center font-label-md text-label-md">
+              AD
+            </div>
+<div>
+<p class="font-label-md text-label-md text-on-surface">Ahmad Dimas</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Mahasiswa Keperawatan</p>
+</div>
+</div>
+<div class="flex text-status-warning">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+</div>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant italic">"Pengalaman magang di RS Cipta Medika sangat membuka wawasan. Mentor yang ditugaskan sangat suportif dan selalu memberikan feedback konstruktif setiap minggunya."</p>
+<div class="mt-4 pt-4 border-t border-surface-variant flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-primary">apartment</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Evaluasi untuk: RS Cipta Medika</span>
+</div>
+</div>
+<div class="bg-surface p-6 rounded-2xl hover:-translate-y-1 transition-transform duration-300">
+<div class="flex justify-between items-start mb-4">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-secondary-container text-on-secondary-container flex items-center justify-center font-label-md text-label-md">
+              HR
+            </div>
+<div>
+<p class="font-label-md text-label-md text-on-surface">Bpk. Hendra R.</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">HRD PT Teknologi N.</p>
+</div>
+</div>
+<div class="flex text-status-warning">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]">star</span>
+</div>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant italic">"Mahasiswa dari STIK Indonesia Jaya menunjukkan etos kerja yang tinggi. Namun, perlu ada peningkatan dalam kemampuan presentasi data teknis kepada manajemen."</p>
+<div class="mt-4 pt-4 border-t border-surface-variant flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-secondary">school</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Evaluasi untuk: Mahasiswa &amp; Kampus</span>
+</div>
+</div>
+<div class="bg-surface p-6 rounded-2xl hover:-translate-y-1 transition-transform duration-300 md:hidden lg:block">
+<div class="flex justify-between items-start mb-4">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-tertiary-container text-on-tertiary-container flex items-center justify-center font-label-md text-label-md">
+              SF
+            </div>
+<div>
+<p class="font-label-md text-label-md text-on-surface">Siti Fadilah</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Mahasiswa Kesmas</p>
+</div>
+</div>
+<div class="flex text-status-warning">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star</span>
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">star_half</span>
+<span class="material-symbols-outlined text-[16px]">star</span>
+</div>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant italic">"Lokasi magang agak jauh dari pusat kota dan transportasi umum terbatas. Tapi program kerjanya sangat terstruktur dan relevan dengan mata kuliah epidemiologi."</p>
+<div class="mt-4 pt-4 border-t border-surface-variant flex items-center gap-2">
+<span class="material-symbols-outlined text-[16px] text-primary">apartment</span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Evaluasi untuk: Dinkes Provinsi</span>
+</div>
+</div>
+</div>
+</div>
+</div></main></div></body></html>

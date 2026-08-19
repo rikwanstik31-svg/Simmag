@@ -1,0 +1,348 @@
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={theme:{extend:{"colors":{"error":"#ba1a1a","bg-subtle":"#F8FAFC","primary-fixed-dim":"#b4c5ff","inverse-primary":"#b4c5ff","secondary":"#565e74","on-secondary-fixed":"#131b2e","surface-container-high":"#dee8ff","outline-variant":"#c3c6d7","surface-dim":"#cfdaf2","primary-container":"#2563eb","surface-tint":"#0053db","tertiary-fixed-dim":"#ffb596","on-secondary":"#ffffff","surface-container-low":"#f0f3ff","on-surface":"#111c2d","on-tertiary-fixed-variant":"#7d2d00","background":"#f9f9ff","surface-container-lowest":"#ffffff","on-tertiary-container":"#ffede6","on-error-container":"#93000a","primary":"#004ac6","on-primary-container":"#eeefff","on-primary-fixed":"#00174b","surface-container-highest":"#d8e3fb","tertiary-fixed":"#ffdbcd","secondary-container":"#dae2fd","status-warning":"#F59E0B","on-primary-fixed-variant":"#003ea8","surface-container":"#e7eeff","on-error":"#ffffff","primary-fixed":"#dbe1ff","border-subtle":"#E2E8F0","on-secondary-fixed-variant":"#3f465c","secondary-fixed":"#dae2fd","on-tertiary":"#ffffff","outline":"#737686","inverse-surface":"#263143","on-background":"#111c2d","on-secondary-container":"#5c647a","status-danger":"#EF4444","status-info":"#3B82F6","on-surface-variant":"#434655","secondary-fixed-dim":"#bec6e0","error-container":"#ffdad6","tertiary-container":"#bc4800","tertiary":"#943700","surface-bright":"#f9f9ff","surface":"#f9f9ff","inverse-on-surface":"#ecf1ff","on-primary":"#ffffff","status-success":"#10B981","on-tertiary-fixed":"#360f00","surface-variant":"#d8e3fb"},"borderRadius":{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},"spacing":{"stack-gap":"1rem","sidebar-width":"260px","margin-mobile":"1rem","container-max":"1440px","gutter":"1.5rem"},"fontFamily":{"code-sm":["monospace"],"body-sm":["Inter"],"display-lg":["Inter"],"headline-md":["Inter"],"headline-xl":["Inter"],"headline-lg":["Inter"],"label-md":["Inter"],"body-lg":["Inter"],"body-md":["Inter"]},"fontSize":{"code-sm":["13px",{"lineHeight":"18px","fontWeight":"400"}],"body-sm":["14px",{"lineHeight":"20px","fontWeight":"400"}],"display-lg":["48px",{"lineHeight":"60px","letterSpacing":"-0.02em","fontWeight":"700"}],"headline-md":["24px",{"lineHeight":"32px","fontWeight":"600"}],"headline-xl":["36px",{"lineHeight":"44px","letterSpacing":"-0.02em","fontWeight":"700"}],"headline-lg":["30px",{"lineHeight":"38px","fontWeight":"600"}],"label-md":["14px",{"lineHeight":"20px","letterSpacing":"0.05em","fontWeight":"600"}],"body-lg":["18px",{"lineHeight":"28px","fontWeight":"400"}],"body-md":["16px",{"lineHeight":"24px","fontWeight":"400"}]}}}}</script><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/></head><body class="bg-background font-body-md text-on-surface"><aside class="fixed left-0 top-0 h-full w-sidebar-width bg-inverse-surface text-on-surface-variant z-50 flex flex-col overflow-y-auto"><div class="p-6 mb-4 flex items-center gap-3 border-b border-outline/20"><img alt="Logo" class="h-10 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AP1WRLtmxr3zWKSdBNMll8yam-AqBRdgyxs7ktgzZpHVhbIb4JhUn0d3-jmFQhBp2xTzIxUJnGY8udN4zZnlAHkf9BSZE1MDDMBcbPE9QjdWTV43ddEkpNg_oJjqtjbL5yn7Cj8n24kbfWXj5ScriUyIC_4Ck38NonlOIVdSLftmnP40SUsJZwamEfR8C-3QKQNtP_xeWKqRWlUBJTIQBP3MH3WfB_2qIAjl3snOQqs6B4jHiECgJeYDmEsqrnc"/><div class="flex flex-col"><span class="font-headline-md text-on-primary-fixed leading-tight tracking-tight">SIMMAG</span><span class="text-[10px] font-label-md uppercase tracking-wider text-primary-fixed-dim">STIK Indonesia Jaya</span></div></div><nav class="flex-1 px-4 py-4 space-y-1" data-active-classes="bg-primary text-on-primary rounded-xl"><a class="flex items-center px-4 py-3 rounded-xl transition-all duration-200 hover:bg-surface-variant/10 text-surface-container-lowest" data-path="dashboard" href="#"><span class="material-symbols-outlined mr-4">dashboard</span><span class="font-label-md">Dashboard</span></a><div class="py-2 px-4 text-[11px] font-bold uppercase tracking-widest text-outline-variant mt-4">Data Master</div><a class="flex items-center px-4 py-3 rounded-xl transition-all duration-200 hover:bg-surface-variant/10 text-surface-container-lowest" data-path="mahasiswa" href="#"><span class="material-symbols-outlined mr-4">group</span><span class="font-label-md">Mahasiswa</span></a><a class="flex items-center px-4 py-3 rounded-xl transition-all duration-200 hover:bg-surface-variant/10 text-surface-container-lowest" data-path="dosen" href="#"><span class="material-symbols-outlined mr-4">person_book</span><span class="font-label-md">Dosen</span></a><a class="flex items-center px-4 py-3 rounded-xl transition-all duration-200 hover:bg-surface-variant/10 text-surface-container-lowest" data-path="program-studi" href="#"><span class="material-symbols-outlined mr-4">school</span><span class="font-label-md">Program Studi</span></a><div class="py-2 px-4 text-[11px] font-bold uppercase tracking-widest text-outline-variant mt-4">Pelayanan</div><a aria-current="page" class="flex items-center px-4 py-3 transition-all duration-200 bg-primary text-on-primary rounded-xl" data-path="pengajuan" href="#"><span class="material-symbols-outlined mr-4">description</span><span class="font-label-md">Verifikasi Pengajuan</span></a><a class="flex items-center px-4 py-3 rounded-xl transition-all duration-200 hover:bg-surface-variant/10 text-surface-container-lowest" data-path="logbook" href="#"><span class="material-symbols-outlined mr-4">history_edu</span><span class="font-label-md">Verifikasi Logbook</span></a><div class="py-2 px-4 text-[11px] font-bold uppercase tracking-widest text-outline-variant mt-4">Control Panel</div><a class="flex items-center px-4 py-3 rounded-xl transition-all duration-200 hover:bg-surface-variant/10 text-surface-container-lowest" data-path="absensi" href="#"><span class="material-symbols-outlined mr-4">how_to_reg</span><span class="font-label-md">Monitoring Absensi</span></a><a class="flex items-center px-4 py-3 rounded-xl transition-all duration-200 hover:bg-surface-variant/10 text-surface-container-lowest" data-path="peta" href="#"><span class="material-symbols-outlined mr-4">map</span><span class="font-label-md">Peta Geofencing</span></a><a class="flex items-center px-4 py-3 rounded-xl transition-all duration-200 hover:bg-surface-variant/10 text-surface-container-lowest" data-path="settings" href="#"><span class="material-symbols-outlined mr-4">settings</span><span class="font-label-md">Pengaturan System</span></a></nav></aside><div class="pl-[260px]"><header class="fixed top-0 left-[260px] right-0 h-20 bg-surface/90 backdrop-blur-md z-40 border-b border-outline-variant/30 flex items-center px-8 justify-between"><div class="flex items-center bg-surface-container-low px-4 py-2 rounded-full w-96 border border-outline-variant/20 focus-within:border-primary transition-all"><span class="material-symbols-outlined text-outline">search</span><input class="bg-transparent border-none focus:ring-0 text-body-sm w-full ml-3 text-on-surface" placeholder="Cari data, mahasiswa, atau dokumen..." type="text"/></div><div class="flex items-center gap-6"><div class="relative p-2 rounded-full hover:bg-surface-container transition-colors cursor-pointer"><span class="material-symbols-outlined text-on-surface-variant">notifications</span><span class="absolute top-1.5 right-1.5 w-2.5 h-2.5 bg-error rounded-full border-2 border-surface"></span></div><div class="flex items-center gap-4 pl-6 border-l border-outline-variant/30"><div class="text-right"><p class="font-label-md text-on-surface leading-none">Admin Pusat</p><p class="text-[10px] font-bold uppercase text-primary tracking-wider mt-1">ADMINISTRATOR</p></div><img alt="Profile" class="w-10 h-10 rounded-full object-cover border-2 border-surface-container-highest" src="https://lh3.googleusercontent.com/aida/AP1WRLvLV9EIjIl0HCLIXgZK0jJiQGdDG3qqANzyuCvHw-ubhDnynP8uPkeiLCY0xUzfMQgGne_Ht07GljoCFyTqPwAo7Oh30ivl86e4l7kBgB7YI_umrEiqdAj77N5rqgIjAOseSyTB0-r9m0K_AUh5wMYWnrit88WxrWjcy9wP_bSwqHGNWGytO0tPVCrlSr1tBQKeQAYFgsr5duEzQKVyEy04Fc4-sRN_11TFDQqSrFpdZ9nv8nKohYjaIio"/></div></div></header><main class="relative pt-20 min-h-screen bg-bg-subtle p-gutter"><div class="flex flex-col w-full gap-stack-gap text-on-background">
+<!-- Header Section -->
+<div class="flex items-end justify-between w-full mb-6 relative">
+<div class="flex flex-col gap-2 z-10">
+<h1 class="font-headline-xl text-headline-xl text-on-surface">Logbook Kegiatan</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl">
+                Catat dan laporkan aktivitas harian Anda selama program magang atau praktik kerja lapangan.
+            </p>
+</div>
+<div class="z-10 flex gap-4">
+<button class="bg-surface-container text-on-surface font-label-md text-label-md px-6 py-3 rounded-full flex items-center gap-2 hover:bg-surface-container-high transition-colors shadow-sm">
+<span class="material-symbols-outlined">download</span>
+                Export PDF
+            </button>
+<button class="bg-primary text-on-primary font-label-md text-label-md px-6 py-3 rounded-full flex items-center gap-2 hover:bg-primary-container transition-colors shadow-md shadow-primary/20" onclick="document.getElementById('tambahLogbookModal').classList.remove('hidden')">
+<span class="material-symbols-outlined">add</span>
+                Tambah Logbook
+            </button>
+</div>
+<!-- Decorative Background Blur -->
+<div class="absolute top-[-40px] right-[10%] w-[300px] h-[300px] bg-primary-fixed-dim/20 rounded-full blur-[80px] pointer-events-none"></div>
+</div>
+<!-- Progress & Summary Bento -->
+<div class="grid grid-cols-12 gap-gutter mb-8">
+<!-- Progress Card -->
+<div class="col-span-12 md:col-span-8 bg-surface rounded-3xl p-6 shadow-md relative overflow-hidden flex flex-col justify-center">
+<div class="relative z-10 flex items-center gap-8">
+<div class="w-32 h-32 relative flex-shrink-0">
+<svg class="w-full h-full transform -rotate-90" viewbox="0 0 100 100">
+<circle class="text-surface-container-high stroke-current" cx="50" cy="50" fill="transparent" r="40" stroke-width="8"></circle>
+<circle class="text-primary stroke-current" cx="50" cy="50" fill="transparent" r="40" stroke-dasharray="251.2" stroke-dashoffset="100.48" stroke-linecap="round" stroke-width="8"></circle>
+</svg>
+<div class="absolute inset-0 flex flex-col items-center justify-center">
+<span class="font-headline-lg text-headline-lg text-on-surface">12</span>
+<span class="font-label-md text-label-md text-on-surface-variant">/ 20</span>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<h2 class="font-headline-md text-headline-md text-on-surface">Progress Logbook</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Anda telah menyelesaikan 60% dari target logbook harian. Pastikan untuk mengisi setiap hari kerja.</p>
+</div>
+</div>
+<div class="absolute bottom-0 right-0 w-64 h-64 bg-secondary-container/30 rounded-full blur-[60px] pointer-events-none translate-x-1/4 translate-y-1/4"></div>
+</div>
+<!-- Status Summary -->
+<div class="col-span-12 md:col-span-4 bg-surface rounded-3xl p-6 shadow-md flex flex-col gap-4">
+<h3 class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider mb-2">Ringkasan Status</h3>
+<div class="flex justify-between items-center bg-surface-container p-3 rounded-xl">
+<div class="flex items-center gap-3">
+<span class="w-3 h-3 rounded-full bg-status-success"></span>
+<span class="font-body-sm text-body-sm text-on-surface">Disetujui</span>
+</div>
+<span class="font-headline-md text-headline-md text-on-surface">8</span>
+</div>
+<div class="flex justify-between items-center bg-surface-container p-3 rounded-xl">
+<div class="flex items-center gap-3">
+<span class="w-3 h-3 rounded-full bg-status-warning"></span>
+<span class="font-body-sm text-body-sm text-on-surface">Menunggu</span>
+</div>
+<span class="font-headline-md text-headline-md text-on-surface">3</span>
+</div>
+<div class="flex justify-between items-center bg-surface-container p-3 rounded-xl">
+<div class="flex items-center gap-3">
+<span class="w-3 h-3 rounded-full bg-status-danger"></span>
+<span class="font-body-sm text-body-sm text-on-surface">Revisi</span>
+</div>
+<span class="font-headline-md text-headline-md text-on-surface">1</span>
+</div>
+</div>
+</div>
+<!-- Main Content Area: Split View -->
+<div class="grid grid-cols-12 gap-gutter">
+<!-- Left Sidebar: Calendar & List -->
+<div class="col-span-12 lg:col-span-4 flex flex-col gap-6">
+<!-- Mini Calendar View -->
+<div class="bg-surface rounded-3xl shadow-sm p-6">
+<div class="flex justify-between items-center mb-6">
+<button class="p-2 hover:bg-surface-container rounded-full text-on-surface-variant transition-colors"><span class="material-symbols-outlined">chevron_left</span></button>
+<span class="font-label-md text-label-md text-on-surface">Oktober 2023</span>
+<button class="p-2 hover:bg-surface-container rounded-full text-on-surface-variant transition-colors"><span class="material-symbols-outlined">chevron_right</span></button>
+</div>
+<div class="grid grid-cols-7 gap-2 text-center mb-2">
+<div class="font-label-md text-[10px] text-on-surface-variant">S</div>
+<div class="font-label-md text-[10px] text-on-surface-variant">S</div>
+<div class="font-label-md text-[10px] text-on-surface-variant">R</div>
+<div class="font-label-md text-[10px] text-on-surface-variant">K</div>
+<div class="font-label-md text-[10px] text-on-surface-variant">J</div>
+<div class="font-label-md text-[10px] text-on-surface-variant">S</div>
+<div class="font-label-md text-[10px] text-on-surface-variant">M</div>
+</div>
+<!-- Mock Calendar Grid -->
+<div class="grid grid-cols-7 gap-2 text-center font-code-sm text-code-sm">
+<div class="p-2 text-on-surface-variant/30">25</div><div class="p-2 text-on-surface-variant/30">26</div><div class="p-2 text-on-surface-variant/30">27</div><div class="p-2 text-on-surface-variant/30">28</div><div class="p-2 text-on-surface-variant/30">29</div><div class="p-2 text-on-surface-variant/30">30</div>
+<div class="p-2 text-on-surface">1</div><div class="p-2 text-on-surface relative"><span class="absolute bottom-1 left-1/2 -translate-x-1/2 w-1 h-1 bg-status-success rounded-full"></span>2</div><div class="p-2 text-on-surface relative"><span class="absolute bottom-1 left-1/2 -translate-x-1/2 w-1 h-1 bg-status-success rounded-full"></span>3</div><div class="p-2 text-on-surface relative"><span class="absolute bottom-1 left-1/2 -translate-x-1/2 w-1 h-1 bg-status-success rounded-full"></span>4</div><div class="p-2 text-on-surface relative"><span class="absolute bottom-1 left-1/2 -translate-x-1/2 w-1 h-1 bg-status-success rounded-full"></span>5</div><div class="p-2 text-on-surface relative"><span class="absolute bottom-1 left-1/2 -translate-x-1/2 w-1 h-1 bg-status-success rounded-full"></span>6</div><div class="p-2 text-on-surface text-error">7</div>
+<div class="p-2 text-on-surface text-error">8</div><div class="p-2 text-on-surface relative"><span class="absolute bottom-1 left-1/2 -translate-x-1/2 w-1 h-1 bg-status-success rounded-full"></span>9</div><div class="p-2 text-on-surface relative"><span class="absolute bottom-1 left-1/2 -translate-x-1/2 w-1 h-1 bg-status-success rounded-full"></span>10</div><div class="p-2 text-on-surface relative"><span class="absolute bottom-1 left-1/2 -translate-x-1/2 w-1 h-1 bg-status-success rounded-full"></span>11</div><div class="p-2 text-on-surface relative"><span class="absolute bottom-1 left-1/2 -translate-x-1/2 w-1 h-1 bg-status-warning rounded-full"></span>12</div><div class="p-2 text-on-surface relative"><span class="absolute bottom-1 left-1/2 -translate-x-1/2 w-1 h-1 bg-status-warning rounded-full"></span>13</div><div class="p-2 text-on-surface text-error">14</div>
+<div class="p-2 text-on-surface text-error">15</div><div class="p-2 text-on-surface relative"><span class="absolute bottom-1 left-1/2 -translate-x-1/2 w-1 h-1 bg-status-danger rounded-full"></span>16</div><div class="p-2 text-on-primary bg-primary rounded-full shadow-sm shadow-primary/30 relative">17</div><div class="p-2 text-on-surface">18</div><div class="p-2 text-on-surface">19</div><div class="p-2 text-on-surface">20</div><div class="p-2 text-on-surface text-error">21</div>
+<div class="p-2 text-on-surface text-error">22</div><div class="p-2 text-on-surface">23</div><div class="p-2 text-on-surface">24</div><div class="p-2 text-on-surface">25</div><div class="p-2 text-on-surface">26</div><div class="p-2 text-on-surface">27</div><div class="p-2 text-on-surface text-error">28</div>
+<div class="p-2 text-on-surface text-error">29</div><div class="p-2 text-on-surface">30</div><div class="p-2 text-on-surface">31</div><div class="p-2 text-on-surface-variant/30">1</div><div class="p-2 text-on-surface-variant/30">2</div><div class="p-2 text-on-surface-variant/30">3</div><div class="p-2 text-on-surface-variant/30">4</div>
+</div>
+</div>
+<!-- List View (Recent) -->
+<div class="bg-surface rounded-3xl shadow-sm p-6 flex-1 flex flex-col">
+<h3 class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider mb-4">Logbook Terbaru</h3>
+<div class="flex flex-col gap-3 overflow-y-auto pr-2" style="max-height: 400px;">
+<!-- Item Active -->
+<div class="p-4 bg-primary-fixed/30 rounded-2xl cursor-pointer relative overflow-hidden group">
+<div class="absolute left-0 top-0 bottom-0 w-1 bg-primary rounded-l-2xl"></div>
+<div class="flex justify-between items-start mb-2">
+<span class="font-code-sm text-code-sm text-primary">17 Okt 2023</span>
+<span class="bg-surface text-on-surface-variant text-[10px] px-2 py-1 rounded-full font-label-md shadow-sm">Draft</span>
+</div>
+<h4 class="font-headline-sm text-body-md font-semibold text-on-surface truncate group-hover:text-primary transition-colors">Analisis Kebutuhan Sistem</h4>
+</div>
+<!-- Item Menunggu -->
+<div class="p-4 hover:bg-surface-container rounded-2xl cursor-pointer transition-colors">
+<div class="flex justify-between items-start mb-2">
+<span class="font-code-sm text-code-sm text-on-surface-variant">16 Okt 2023</span>
+<span class="bg-status-danger/10 text-status-danger text-[10px] px-2 py-1 rounded-full font-label-md">Revisi</span>
+</div>
+<h4 class="font-headline-sm text-body-md font-semibold text-on-surface truncate">Rapat Koordinasi Tim Pengembang</h4>
+</div>
+<!-- Item Disetujui -->
+<div class="p-4 hover:bg-surface-container rounded-2xl cursor-pointer transition-colors">
+<div class="flex justify-between items-start mb-2">
+<span class="font-code-sm text-code-sm text-on-surface-variant">13 Okt 2023</span>
+<span class="bg-status-warning/10 text-status-warning text-[10px] px-2 py-1 rounded-full font-label-md">Menunggu</span>
+</div>
+<h4 class="font-headline-sm text-body-md font-semibold text-on-surface truncate">Implementasi UI Dashboard Utama</h4>
+</div>
+<div class="p-4 hover:bg-surface-container rounded-2xl cursor-pointer transition-colors">
+<div class="flex justify-between items-start mb-2">
+<span class="font-code-sm text-code-sm text-on-surface-variant">12 Okt 2023</span>
+<span class="bg-status-success/10 text-status-success text-[10px] px-2 py-1 rounded-full font-label-md">Disetujui</span>
+</div>
+<h4 class="font-headline-sm text-body-md font-semibold text-on-surface truncate">Setup Environment Development Server</h4>
+</div>
+</div>
+</div>
+</div>
+<!-- Right Content: Detail View -->
+<div class="col-span-12 lg:col-span-8">
+<div class="bg-surface rounded-3xl shadow-sm p-8 min-h-full">
+<!-- Detail Header -->
+<div class="flex justify-between items-start mb-8 pb-6 border-b border-surface-container-high">
+<div>
+<div class="flex items-center gap-3 mb-2">
+<span class="bg-primary-fixed text-on-primary-fixed text-[10px] px-3 py-1 rounded-full font-label-md tracking-wider uppercase">Pengembangan</span>
+<span class="font-code-sm text-code-sm text-on-surface-variant">Selasa, 17 Oktober 2023</span>
+</div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-2">Analisis Kebutuhan Sistem Modul Absensi</h2>
+<div class="flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-outline-variant"></span>
+<span class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Status: Draft</span>
+</div>
+</div>
+<div class="flex gap-2">
+<button class="w-10 h-10 rounded-full bg-surface-container flex items-center justify-center text-on-surface-variant hover:bg-surface-container-high transition-colors"><span class="material-symbols-outlined text-[20px]">edit</span></button>
+<button class="w-10 h-10 rounded-full bg-error-container text-on-error-container flex items-center justify-center hover:bg-error/20 transition-colors"><span class="material-symbols-outlined text-[20px]">delete</span></button>
+</div>
+</div>
+<!-- Detail Content -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-8 mb-8">
+<div class="flex flex-col gap-6">
+<div>
+<h3 class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider mb-2">Deskripsi Kegiatan</h3>
+<p class="font-body-md text-body-md text-on-surface leading-relaxed">
+                                Melakukan wawancara dengan stakeholder terkait untuk mengumpulkan kebutuhan sistem absensi berbasis geofencing. Mendokumentasikan alur kerja saat ini dan mengidentifikasi pain points yang perlu diselesaikan oleh sistem baru. Menyusun dokumen System Requirements Specification (SRS) awal.
+                            </p>
+</div>
+<div>
+<h3 class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider mb-2">Hasil / Keluaran</h3>
+<ul class="list-disc list-inside font-body-md text-body-md text-on-surface leading-relaxed space-y-1">
+<li>Draft dokumen SRS v0.1</li>
+<li>User flow diagram (BPMN)</li>
+<li>Daftar fitur MVP prioritas</li>
+</ul>
+</div>
+</div>
+<div class="flex flex-col gap-6">
+<div>
+<h3 class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider mb-2">Kendala</h3>
+<p class="font-body-md text-body-md text-on-surface leading-relaxed">
+                                Terdapat perbedaan pemahaman antara divisi HR dan Operasional terkait toleransi waktu keterlambatan dan akurasi GPS pada perangkat kelas bawah.
+                            </p>
+</div>
+<div>
+<h3 class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider mb-2">Solusi</h3>
+<p class="font-body-md text-body-md text-on-surface leading-relaxed">
+                                Mengusulkan penerapan sistem radius dinamis berdasarkan kualitas sinyal GPS dan fitur manual override dengan otorisasi supervisor jika lokasi tidak terdeteksi akurat.
+                            </p>
+</div>
+</div>
+</div>
+<!-- Photos Section -->
+<div class="mb-10">
+<h3 class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider mb-4">Foto Kegiatan</h3>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-4">
+<div class="aspect-square rounded-2xl overflow-hidden relative group cursor-pointer">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-500 group-hover:scale-110" data-alt="A professional photo showing a meeting room with 3 people discussing system requirements. One person is pointing at a whiteboard with flowcharts. Bright modern office lighting. The style is clear, institutional, and high-quality." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuC_tN4QvnWZkHqiYsjYGPBfkfLkZmVgKI6GTWiZ43Tqraf49exImVyGR3Q7S_UA01XAht7t5qW2zadmvFPUmjltFF-e7aL_38GmSQQ-31B4cqW1A-qjhzE8dHyQ2sPgQX6PqFY3kYeAbbZ-i3S_Wtmuk_1oEBcBxJosKiVGfjxXwdOBt3KncTL3uWEqdoyAZq_x0X9ECTWGy92h0SJjkXUv9t9PCdwvT1Z-3ZDuEVdaSfhvZ-0tIFE2')"></div>
+<div class="absolute inset-0 bg-inverse-surface/0 group-hover:bg-inverse-surface/20 transition-colors flex items-center justify-center">
+<span class="material-symbols-outlined text-on-primary opacity-0 group-hover:opacity-100 transition-opacity">zoom_in</span>
+</div>
+</div>
+<div class="aspect-square rounded-2xl overflow-hidden relative group cursor-pointer">
+<div class="w-full h-full bg-cover bg-center transition-transform duration-500 group-hover:scale-110" data-alt="A close up photo of a laptop screen displaying a BPMN diagram and a draft document. Next to the laptop is a notebook with handwritten notes and a pen. Shallow depth of field, focused on the screen. Professional workspace setting." style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCWWmz2RBp15vtwwE8xWYtGjPmq-dwEKgswCHmIStY2YVqN0xmDiFK3S5a_5hskyFQRPCtOT6NOeFHdlFyFKCVqtFECPcTRY3BH2o0gKgPPVzM7hx7coXQjta-VRMtXh5i-36sUGsIW26Y4J5DAjf2YY94vKNx1xe1ju55V06XQzfvUwiDKIib-ZLvhazgCNovKsEYFL-JGOtrAyLHscf0Vb5jaGIRWRrrbIqb9nw_o-bOaQwPIkCAM')"></div>
+<div class="absolute inset-0 bg-inverse-surface/0 group-hover:bg-inverse-surface/20 transition-colors flex items-center justify-center">
+<span class="material-symbols-outlined text-on-primary opacity-0 group-hover:opacity-100 transition-opacity">zoom_in</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Feedback Section -->
+<div class="bg-surface-container-low rounded-2xl p-6">
+<h3 class="font-label-md text-label-md text-on-surface-variant uppercase tracking-wider mb-4 flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">forum</span>
+                        Feedback Pembimbing
+                    </h3>
+<div class="text-center py-8">
+<p class="font-body-md text-body-md text-on-surface-variant italic">Belum ada feedback. Logbook masih dalam status Draft.</p>
+</div>
+<!-- Example of populated feedback (hidden by default in this state) -->
+<!-- 
+                    <div class="flex gap-4">
+                        <div class="w-10 h-10 rounded-full bg-primary flex items-center justify-center text-on-primary font-label-md">DR</div>
+                        <div>
+                            <div class="flex items-baseline gap-2 mb-1">
+                                <span class="font-label-md text-label-md text-on-surface">Dr. Budi Santoso, M.Kom</span>
+                                <span class="font-code-sm text-code-sm text-on-surface-variant">18 Okt, 09:00</span>
+                            </div>
+                            <p class="font-body-md text-body-md text-on-surface">Solusi yang ditawarkan cukup baik. Tolong pastikan radius dinamis didukung oleh library geofencing yang akan digunakan. Lanjutkan ke tahap desain arsitektur.</p>
+                        </div>
+                    </div>
+                    -->
+</div>
+<!-- Action Bar -->
+<div class="mt-8 flex justify-end gap-4 border-t border-surface-container-high pt-6">
+<button class="bg-transparent text-primary font-label-md text-label-md px-6 py-2 rounded-full hover:bg-primary-fixed/20 transition-colors">
+                        Simpan Draft
+                    </button>
+<button class="bg-primary text-on-primary font-label-md text-label-md px-6 py-2 rounded-full flex items-center gap-2 hover:bg-primary-container transition-colors shadow-md shadow-primary/20">
+                        Ajukan Validasi
+                        <span class="material-symbols-outlined text-[18px]">send</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Modal Tambah Logbook (Hidden by default) -->
+<div class="fixed inset-0 z-50 hidden bg-inverse-surface/40 backdrop-blur-sm flex items-center justify-center p-4" id="tambahLogbookModal">
+<div class="bg-surface w-full max-w-3xl rounded-3xl shadow-xl flex flex-col max-h-[921px] overflow-hidden animate-[scale-in_0.2s_ease-out]">
+<!-- Modal Header -->
+<div class="px-8 py-6 border-b border-surface-container-high flex justify-between items-center bg-surface sticky top-0 z-10">
+<h2 class="font-headline-md text-headline-md text-on-surface">Tambah Logbook Harian</h2>
+<button class="w-10 h-10 rounded-full hover:bg-surface-container flex items-center justify-center text-on-surface-variant transition-colors" onclick="document.getElementById('tambahLogbookModal').classList.add('hidden')">
+<span class="material-symbols-outlined">close</span>
+</button>
+</div>
+<!-- Modal Body (Scrollable) -->
+<div class="p-8 overflow-y-auto flex-1 custom-scrollbar">
+<form class="flex flex-col gap-6">
+<!-- Row 1: Date & Category -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="flex flex-col gap-2">
+<label class="font-label-md text-label-md text-on-surface-variant">Tanggal Kegiatan</label>
+<input class="bg-surface-container-low text-on-surface font-body-md text-body-md px-4 py-3 rounded-xl border border-outline-variant focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all" type="date" value="2023-10-17"/>
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label-md text-label-md text-on-surface-variant">Kategori Kegiatan</label>
+<select class="bg-surface-container-low text-on-surface font-body-md text-body-md px-4 py-3 rounded-xl border border-outline-variant focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all appearance-none bg-[url('data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22292.4%22%20height%3D%22292.4%22%3E%3Cpath%20fill%3D%22%23737686%22%20d%3D%22M287%2069.4a17.6%2017.6%200%200%200-13-5.4H18.4c-5%200-9.3%201.8-12.9%205.4A17.6%2017.6%200%200%200%200%2082.2c0%205%201.8%209.3%205.4%2012.9l128%20127.9c3.6%203.6%207.8%205.4%2012.8%205.4s9.2-1.8%2012.8-5.4L287%2095c3.5-3.5%205.4-7.8%205.4-12.8%200-5-1.9-9.2-5.5-12.8z%22%2F%3E%3C%2Fsvg%3E')] bg-[length:12px_12px] bg-no-repeat bg-[position:right_1rem_center]">
+<option>Pengembangan Sistem</option>
+<option>Rapat / Diskusi</option>
+<option>Analisis Data</option>
+<option>Testing / QA</option>
+<option>Lainnya</option>
+</select>
+</div>
+</div>
+<!-- Row 2: Title -->
+<div class="flex flex-col gap-2">
+<label class="font-label-md text-label-md text-on-surface-variant">Judul Singkat Kegiatan</label>
+<input class="bg-surface-container-low text-on-surface font-body-md text-body-md px-4 py-3 rounded-xl border border-outline-variant focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all" placeholder="Contoh: Implementasi UI Login Page" type="text"/>
+</div>
+<!-- Row 3: Description -->
+<div class="flex flex-col gap-2">
+<label class="font-label-md text-label-md text-on-surface-variant">Deskripsi Detail</label>
+<textarea class="bg-surface-container-low text-on-surface font-body-md text-body-md px-4 py-3 rounded-xl border border-outline-variant focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all resize-none" placeholder="Jelaskan secara rinci apa yang Anda kerjakan hari ini..." rows="4"></textarea>
+</div>
+<!-- Row 4: Results -->
+<div class="flex flex-col gap-2">
+<label class="font-label-md text-label-md text-on-surface-variant">Hasil / Capaian</label>
+<textarea class="bg-surface-container-low text-on-surface font-body-md text-body-md px-4 py-3 rounded-xl border border-outline-variant focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all resize-none" placeholder="Apa output dari kegiatan ini?" rows="2"></textarea>
+</div>
+<!-- Row 5: Obstacles & Solutions -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="flex flex-col gap-2">
+<label class="font-label-md text-label-md text-on-surface-variant">Kendala yang Dihadapi</label>
+<textarea class="bg-surface-container-low text-on-surface font-body-md text-body-md px-4 py-3 rounded-xl border border-outline-variant focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all resize-none" placeholder="Opsional" rows="3"></textarea>
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label-md text-label-md text-on-surface-variant">Solusi yang Diterapkan</label>
+<textarea class="bg-surface-container-low text-on-surface font-body-md text-body-md px-4 py-3 rounded-xl border border-outline-variant focus:border-primary focus:ring-1 focus:ring-primary outline-none transition-all resize-none" placeholder="Opsional" rows="3"></textarea>
+</div>
+</div>
+<!-- Row 6: Image Upload -->
+<div class="flex flex-col gap-2">
+<label class="font-label-md text-label-md text-on-surface-variant">Foto Kegiatan / Bukti Pendukung</label>
+<div class="border-2 border-dashed border-outline-variant rounded-2xl p-8 flex flex-col items-center justify-center gap-4 bg-surface-container-low/50 hover:bg-surface-container-low transition-colors cursor-pointer group">
+<div class="w-16 h-16 rounded-full bg-primary-fixed/50 flex items-center justify-center text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-[32px]">cloud_upload</span>
+</div>
+<div class="text-center">
+<p class="font-body-md text-body-md text-on-surface"><span class="font-bold text-primary">Klik untuk upload</span> atau drag and drop</p>
+<p class="font-code-sm text-code-sm text-on-surface-variant mt-1">PNG, JPG, JPEG (Max. 5MB)</p>
+</div>
+</div>
+</div>
+</form>
+</div>
+<!-- Modal Footer -->
+<div class="px-8 py-6 border-t border-surface-container-high bg-surface flex justify-end gap-4 sticky bottom-0 z-10">
+<button class="bg-transparent text-on-surface-variant font-label-md text-label-md px-6 py-2 rounded-full hover:bg-surface-container transition-colors" onclick="document.getElementById('tambahLogbookModal').classList.add('hidden')">
+                Batal
+            </button>
+<button class="bg-primary text-on-primary font-label-md text-label-md px-6 py-2 rounded-full flex items-center gap-2 hover:bg-primary-container transition-colors shadow-md shadow-primary/20">
+                Simpan Draft
+            </button>
+</div>
+</div>
+</div>
+<style>
+    /* Scoped micro-animations for the modal, avoiding global style tags where possible but tailwind doesn't have scale-in natively without config */
+    @keyframes scale-in {
+        from { transform: scale(0.95); opacity: 0; }
+        to { transform: scale(1); opacity: 1; }
+    }
+    .custom-scrollbar::-webkit-scrollbar {
+        width: 6px;
+    }
+    .custom-scrollbar::-webkit-scrollbar-track {
+        background: transparent;
+    }
+    .custom-scrollbar::-webkit-scrollbar-thumb {
+        background-color: var(--tw-colors-outline-variant);
+        border-radius: 20px;
+    }
+</style></main></div></body></html>

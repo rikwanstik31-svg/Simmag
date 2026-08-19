@@ -1,0 +1,305 @@
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={theme:{extend:{"colors":{"secondary-container":"#dae2fd","surface-container-high":"#dee8ff","on-primary-fixed-variant":"#003ea8","status-warning":"#F59E0B","tertiary-fixed":"#ffdbcd","surface-variant":"#d8e3fb","on-tertiary-container":"#ffede6","surface-bright":"#f9f9ff","inverse-surface":"#263143","surface-container-low":"#f0f3ff","outline":"#737686","on-tertiary-fixed-variant":"#7d2d00","surface-container":"#e7eeff","surface-container-lowest":"#ffffff","border-subtle":"#E2E8F0","on-secondary-fixed-variant":"#3f465c","on-tertiary":"#ffffff","on-surface":"#111c2d","on-secondary-fixed":"#131b2e","background":"#f9f9ff","error":"#ba1a1a","on-background":"#111c2d","secondary-fixed-dim":"#bec6e0","tertiary-fixed-dim":"#ffb596","on-primary-fixed":"#00174b","inverse-on-surface":"#ecf1ff","secondary-fixed":"#dae2fd","primary":"#004ac6","on-error":"#ffffff","status-info":"#3B82F6","surface-container-highest":"#d8e3fb","on-primary-container":"#eeefff","primary-fixed":"#dbe1ff","status-success":"#10B981","outline-variant":"#c3c6d7","on-primary":"#ffffff","on-secondary-container":"#5c647a","status-danger":"#EF4444","on-error-container":"#93000a","inverse-primary":"#b4c5ff","tertiary":"#943700","on-secondary":"#ffffff","error-container":"#ffdad6","tertiary-container":"#bc4800","on-tertiary-fixed":"#360f00","surface-dim":"#cfdaf2","surface-tint":"#0053db","surface":"#f9f9ff","bg-subtle":"#F8FAFC","secondary":"#565e74","on-surface-variant":"#434655","primary-fixed-dim":"#b4c5ff","primary-container":"#2563eb"},"borderRadius":{"DEFAULT":"0.125rem","lg":"0.25rem","xl":"0.5rem","full":"0.75rem"},"spacing":{"margin-mobile":"1rem","sidebar-width":"260px","gutter":"1.5rem","container-max":"1440px","stack-gap":"1rem"},"fontFamily":{"code-sm":["monospace"],"headline-lg":["Inter"],"headline-md":["Inter"],"headline-xl":["Inter"],"display-lg":["Inter"],"body-sm":["Inter"],"body-lg":["Inter"],"label-md":["Inter"],"body-md":["Inter"]},"fontSize":{"code-sm":["13px",{"lineHeight":"18px","fontWeight":"400"}],"headline-lg":["30px",{"lineHeight":"38px","fontWeight":"600"}],"headline-md":["24px",{"lineHeight":"32px","fontWeight":"600"}],"headline-xl":["36px",{"lineHeight":"44px","letterSpacing":"-0.02em","fontWeight":"700"}],"display-lg":["48px",{"lineHeight":"60px","letterSpacing":"-0.02em","fontWeight":"700"}],"body-sm":["14px",{"lineHeight":"20px","fontWeight":"400"}],"body-lg":["18px",{"lineHeight":"28px","fontWeight":"400"}],"label-md":["14px",{"lineHeight":"20px","letterSpacing":"0.05em","fontWeight":"600"}],"body-md":["16px",{"lineHeight":"24px","fontWeight":"400"}]}}}}</script><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/></head><body class="bg-background font-body-md text-on-surface"><aside class="fixed left-0 top-0 h-full w-sidebar-width bg-inverse-surface text-on-surface-variant z-50 flex flex-col overflow-y-auto"><div class="p-6 mb-4 flex items-center gap-3 border-b border-outline/20"><img alt="Logo" class="h-10 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/AP1WRLtmxr3zWKSdBNMll8yam-AqBRdgyxs7ktgzZpHVhbIb4JhUn0d3-jmFQhBp2xTzIxUJnGY8udN4zZnlAHkf9BSZE1MDDMBcbPE9QjdWTV43ddEkpNg_oJjqtjbL5yn7Cj8n24kbfWXj5ScriUyIC_4Ck38NonlOIVdSLftmnP40SUsJZwamEfR8C-3QKQNtP_xeWKqRWlUBJTIQBP3MH3WfB_2qIAjl3snOQqs6B4jHiECgJeYDmEsqrnc"/><div class="flex flex-col"><span class="font-headline-md text-on-primary-fixed leading-tight tracking-tight">SIMMAG</span><span class="text-[10px] font-label-md uppercase tracking-wider text-primary-fixed-dim">STIK Indonesia Jaya</span></div></div><nav class="flex-1 px-4 py-4 space-y-1" data-active-classes="bg-primary text-on-primary rounded-xl"><a class="flex items-center px-4 py-3 rounded-xl transition-all duration-200 hover:bg-surface-variant/10 text-surface-container-lowest" data-path="dashboard" href="#"><span class="material-symbols-outlined mr-4">dashboard</span><span class="font-label-md">Dashboard</span></a><div class="py-2 px-4 text-[11px] font-bold uppercase tracking-widest text-outline-variant mt-4">Monitoring &amp; Bimbingan</div><a class="flex items-center px-4 py-3 rounded-xl transition-all duration-200 hover:bg-surface-variant/10 text-surface-container-lowest" data-path="bimbingan-online" href="#"><span class="material-symbols-outlined mr-4">forum</span><span class="font-label-md">Bimbingan Online</span></a><a class="flex items-center px-4 py-3 rounded-xl transition-all duration-200 hover:bg-surface-variant/10 text-surface-container-lowest" data-path="kunjungan-dosen" href="#"><span class="material-symbols-outlined mr-4">person_pin_circle</span><span class="font-label-md">Kunjungan Dosen</span></a><a class="flex items-center px-4 py-3 rounded-xl transition-all duration-200 hover:bg-surface-variant/10 text-surface-container-lowest" data-path="logbook" href="#"><span class="material-symbols-outlined mr-4">history_edu</span><span class="font-label-md">Verifikasi Logbook</span></a><div class="py-2 px-4 text-[11px] font-bold uppercase tracking-widest text-outline-variant mt-4">Control Panel</div><a class="flex items-center px-4 py-3 rounded-xl transition-all duration-200 hover:bg-surface-variant/10 text-surface-container-lowest" data-path="absensi" href="#"><span class="material-symbols-outlined mr-4">how_to_reg</span><span class="font-label-md">Monitoring Absensi</span></a><a aria-current="page" class="flex items-center px-4 py-3 transition-all duration-200 bg-primary text-on-primary rounded-xl" data-path="early-warning-system" href="#"><span class="material-symbols-outlined mr-4">warning_amber</span><span class="font-label-md">Early Warning System</span></a><a class="flex items-center px-4 py-3 rounded-xl transition-all duration-200 hover:bg-surface-variant/10 text-surface-container-lowest" data-path="peta" href="#"><span class="material-symbols-outlined mr-4">map</span><span class="font-label-md">Peta Geofencing</span></a><div class="py-2 px-4 text-[11px] font-bold uppercase tracking-widest text-outline-variant mt-4">Sistem</div><a class="flex items-center px-4 py-3 rounded-xl transition-all duration-200 hover:bg-surface-variant/10 text-surface-container-lowest" data-path="mahasiswa" href="#"><span class="material-symbols-outlined mr-4">group</span><span class="font-label-md">Data Mahasiswa</span></a><a class="flex items-center px-4 py-3 rounded-xl transition-all duration-200 hover:bg-surface-variant/10 text-surface-container-lowest" data-path="settings" href="#"><span class="material-symbols-outlined mr-4">settings</span><span class="font-label-md">Pengaturan</span></a></nav></aside><div class="pl-[260px]"><header class="fixed top-0 left-[260px] right-0 h-20 bg-surface/90 backdrop-blur-md z-40 border-b border-outline-variant/30 flex items-center px-8 justify-between"><div class="flex items-center bg-surface-container-low px-4 py-2 rounded-full w-96 border border-outline-variant/20 focus-within:border-primary transition-all"><span class="material-symbols-outlined text-outline">search</span><input class="bg-transparent border-none focus:ring-0 text-body-sm w-full ml-3 text-on-surface" placeholder="Cari bimbingan, mahasiswa, atau lokasi..." type="text"/></div><div class="flex items-center gap-6"><div class="relative p-2 rounded-full hover:bg-surface-container transition-colors cursor-pointer"><span class="material-symbols-outlined text-on-surface-variant">notifications</span><span class="absolute top-1.5 right-1.5 w-2.5 h-2.5 bg-error rounded-full border-2 border-surface"></span></div><div class="flex items-center gap-4 pl-6 border-l border-outline-variant/30"><div class="text-right"><p class="font-label-md text-on-surface leading-none">Admin Pusat</p><p class="text-[10px] font-bold uppercase text-primary tracking-wider mt-1">ADMINISTRATOR</p></div><img alt="Profile" class="w-10 h-10 rounded-full object-cover border-2 border-surface-container-highest" src="https://lh3.googleusercontent.com/aida/AP1WRLvLV9EIjIl0HCLIXgZK0jJiQGdDG3qqANzyuCvHw-ubhDnynP8uPkeiLCY0xUzfMQgGne_Ht07GljoCFyTqPwAo7Oh30ivl86e4l7kBgB7YI_umrEiqdAj77N5rqgIjAOseSyTB0-r9m0K_AUh5wMYWnrit88WxrWjcy9wP_bSwqHGNWGytO0tPVCrlSr1tBQKeQAYFgsr5duEzQKVyEy04Fc4-sRN_11TFDQqSrFpdZ9nv8nKohYjaIio"/></div></div></header><main class="relative pt-20 min-h-screen bg-bg-subtle p-gutter"><div class="flex flex-col w-full gap-gutter">
+<!-- Header & Filters -->
+<div class="flex flex-col md:flex-row justify-between items-start md:items-center gap-4 bg-surface-container-lowest p-6 rounded-xl shadow-sm border border-border-subtle relative overflow-hidden">
+<!-- Decorative background element -->
+<div class="absolute -top-12 -right-12 w-32 h-32 bg-error/5 rounded-full blur-2xl pointer-events-none"></div>
+<div>
+<h1 class="font-headline-xl text-on-surface">Early Warning System</h1>
+<p class="font-body-md text-on-surface-variant mt-1 max-w-2xl">Monitor performa dan kedisiplinan mahasiswa secara real-time. Sistem akan secara otomatis menandai mahasiswa yang berisiko mengalami kendala akademik atau administratif.</p>
+</div>
+<div class="flex items-center gap-3 w-full md:w-auto">
+<div class="relative w-full md:w-48">
+<select class="w-full appearance-none bg-surface-container-low border border-border-subtle text-on-surface font-body-sm py-2.5 pl-4 pr-10 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/50 transition-all cursor-pointer">
+<option value="all">Semua Prodi</option>
+<option value="keperawatan">S1 Keperawatan</option>
+<option value="kebidanan">D3 Kebidanan</option>
+</select>
+<span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 text-outline-variant pointer-events-none text-[20px]">expand_more</span>
+</div>
+<div class="relative w-full md:w-56">
+<select class="w-full appearance-none bg-surface-container-low border border-border-subtle text-on-surface font-body-sm py-2.5 pl-4 pr-10 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/50 transition-all cursor-pointer">
+<option value="all">Semua Dosen Pembimbing</option>
+<option value="d1">Dr. Budi Santoso</option>
+<option value="d2">Siti Aminah, M.Kep</option>
+</select>
+<span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 text-outline-variant pointer-events-none text-[20px]">expand_more</span>
+</div>
+</div>
+</div>
+<!-- Summary Metrics Bento Grid -->
+<div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+<!-- High Risk Card -->
+<div class="bg-error-container p-6 rounded-xl relative overflow-hidden flex flex-col justify-between group cursor-default transition-all duration-300 hover:shadow-md">
+<div class="absolute -bottom-8 -right-8 w-40 h-40 bg-error/10 rounded-full blur-xl group-hover:scale-110 transition-transform duration-500"></div>
+<div class="flex items-start justify-between mb-4 z-10">
+<div class="p-3 bg-error text-on-error rounded-xl shadow-sm">
+<span class="material-symbols-outlined text-[28px]" style="font-variation-settings: 'FILL' 1;">error</span>
+</div>
+<span class="bg-surface-container-lowest/80 backdrop-blur-sm px-3 py-1 rounded-full font-label-md text-error flex items-center gap-1 border border-error/20">
+<span class="w-2 h-2 rounded-full bg-error animate-pulse"></span>
+          Kritis
+        </span>
+</div>
+<div class="z-10">
+<h2 class="font-display-lg text-on-error-container">3</h2>
+<p class="font-body-md text-on-error-container/80 font-medium">Mahasiswa Risiko Tinggi</p>
+<p class="font-body-sm text-on-error-container/60 mt-2 line-clamp-2">Memiliki &gt;2 peringatan aktif. Segera lakukan tindakan preventif.</p>
+</div>
+</div>
+<!-- Medium Risk Card -->
+<div class="bg-[#FEF3C7] p-6 rounded-xl relative overflow-hidden flex flex-col justify-between group cursor-default transition-all duration-300 hover:shadow-md">
+<div class="absolute -bottom-8 -right-8 w-40 h-40 bg-status-warning/10 rounded-full blur-xl group-hover:scale-110 transition-transform duration-500"></div>
+<div class="flex items-start justify-between mb-4 z-10">
+<div class="p-3 bg-status-warning text-white rounded-xl shadow-sm">
+<span class="material-symbols-outlined text-[28px]" style="font-variation-settings: 'FILL' 1;">warning</span>
+</div>
+<span class="bg-surface-container-lowest/80 backdrop-blur-sm px-3 py-1 rounded-full font-label-md text-[#92400E] flex items-center gap-1 border border-status-warning/20">
+<span class="w-2 h-2 rounded-full bg-status-warning"></span>
+          Perhatian
+        </span>
+</div>
+<div class="z-10">
+<h2 class="font-display-lg text-[#92400E]">5</h2>
+<p class="font-body-md text-[#92400E]/80 font-medium">Mahasiswa Perlu Perhatian</p>
+<p class="font-body-sm text-[#92400E]/60 mt-2 line-clamp-2">Memiliki 1-2 peringatan aktif tingkat sedang.</p>
+</div>
+</div>
+<!-- Active Warnings Breakdown -->
+<div class="bg-surface-container-lowest p-6 rounded-xl border border-border-subtle shadow-sm flex flex-col">
+<h3 class="font-headline-md text-on-surface mb-1">Distribusi Peringatan</h3>
+<p class="font-body-sm text-on-surface-variant mb-6">Berdasarkan kategori pemicu EWS</p>
+<div class="flex-1 flex flex-col justify-center gap-4">
+<div class="flex items-center gap-4 group">
+<div class="w-8 h-8 rounded-full bg-error-container flex items-center justify-center text-error group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-[18px]">co_present</span>
+</div>
+<div class="flex-1">
+<div class="flex justify-between mb-1">
+<span class="font-label-md text-on-surface">Kehadiran &lt; 80%</span>
+<span class="font-label-md text-on-surface">4</span>
+</div>
+<div class="w-full bg-surface-container-high rounded-full h-2 overflow-hidden">
+<div class="bg-error h-2 rounded-full" style="width: 45%"></div>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-4 group">
+<div class="w-8 h-8 rounded-full bg-[#FEF3C7] flex items-center justify-center text-[#B45309] group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-[18px]">menu_book</span>
+</div>
+<div class="flex-1">
+<div class="flex justify-between mb-1">
+<span class="font-label-md text-on-surface">Logbook Kosong &gt; 3 Hari</span>
+<span class="font-label-md text-on-surface">6</span>
+</div>
+<div class="w-full bg-surface-container-high rounded-full h-2 overflow-hidden">
+<div class="bg-status-warning h-2 rounded-full" style="width: 65%"></div>
+</div>
+</div>
+</div>
+<div class="flex items-center gap-4 group">
+<div class="w-8 h-8 rounded-full bg-primary-container flex items-center justify-center text-primary group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-[18px]">forum</span>
+</div>
+<div class="flex-1">
+<div class="flex justify-between mb-1">
+<span class="font-label-md text-on-surface">Belum Bimbingan &gt; 1 Mgg</span>
+<span class="font-label-md text-on-surface">2</span>
+</div>
+<div class="w-full bg-surface-container-high rounded-full h-2 overflow-hidden">
+<div class="bg-primary h-2 rounded-full" style="width: 20%"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Detailed EWS List -->
+<div class="bg-surface-container-lowest rounded-xl border border-border-subtle shadow-sm overflow-hidden flex flex-col">
+<!-- List Header -->
+<div class="p-6 border-b border-border-subtle flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 bg-surface-container-low/50">
+<div>
+<h3 class="font-headline-md text-on-surface">Daftar Mahasiswa Terindikasi EWS</h3>
+<p class="font-body-sm text-on-surface-variant">Menampilkan 8 mahasiswa yang memerlukan tindak lanjut.</p>
+</div>
+<div class="flex items-center gap-3">
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline-variant text-[20px]">search</span>
+<input class="bg-surface border border-border-subtle text-on-surface font-body-sm py-2 pl-10 pr-4 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/50 transition-all w-64" placeholder="Cari nama/NIM..." type="text"/>
+</div>
+<button class="flex items-center gap-2 px-4 py-2 bg-surface-container border border-border-subtle hover:bg-surface-container-high text-on-surface font-label-md rounded-lg transition-colors">
+<span class="material-symbols-outlined text-[20px]">filter_list</span>
+          Filter
+        </button>
+</div>
+</div>
+<!-- Student List (Grid layout for cards) -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-4 p-6 bg-surface">
+<!-- Student Card 1 (High Risk) -->
+<div class="bg-surface-container-lowest border border-border-subtle p-5 rounded-xl flex flex-col gap-4 hover:shadow-md transition-shadow relative overflow-hidden group">
+<!-- Status Indicator Line -->
+<div class="absolute left-0 top-0 bottom-0 w-1.5 bg-error"></div>
+<div class="flex justify-between items-start pl-2">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full overflow-hidden bg-surface-container-high border-2 border-surface-container">
+<img class="w-full h-full object-cover" data-alt="Professional portrait of a male nursing student, looking slightly stressed, well lit studio shot, high resolution, corporate modern aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA82w-E81ZoLjzWUGeuAJEQ0S0jFD7Abp9ZP6xfx01Epq2jiah7TTjxUgbDCKGB0hGCXn1Evr7bqOgZPZXpUrwNQVHoSFZ2WeFHTLGbyoUPJ-oDb4mkCNdvwx1jz5HCEcba8Ad4J8T44e7fU7vGmOpbcCde9FmuneWTFvkmkVlPWTLb4baucg225mH2teHlcJ0c-Atxclz2u9vvw-paYRh-Mp4usof_OYJCy_M7inP1C40qKiD0oIhX"/>
+</div>
+<div>
+<h4 class="font-headline-sm text-on-surface font-semibold">Ahmad Fauzi</h4>
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="font-code-sm bg-surface-container px-1.5 py-0.5 rounded text-xs">NIM: 10293847</span>
+<span class="font-body-sm">•</span>
+<span class="font-body-sm">S1 Keperawatan</span>
+</div>
+</div>
+</div>
+<span class="bg-error-container text-on-error-container px-2.5 py-1 rounded-md font-label-md text-xs uppercase tracking-wider font-bold">Tinggi</span>
+</div>
+<div class="pl-2 space-y-2 mt-2">
+<!-- Warnings -->
+<div class="flex items-start gap-2 bg-error/5 p-2 rounded-lg border border-error/10">
+<span class="material-symbols-outlined text-error text-[18px] mt-0.5">co_present</span>
+<div>
+<p class="font-label-md text-on-surface text-sm">Kehadiran Kritis (65%)</p>
+<p class="font-body-sm text-on-surface-variant text-xs">Jauh di bawah batas minimal 80%.</p>
+</div>
+</div>
+<div class="flex items-start gap-2 bg-error/5 p-2 rounded-lg border border-error/10">
+<span class="material-symbols-outlined text-error text-[18px] mt-0.5">menu_book</span>
+<div>
+<p class="font-label-md text-on-surface text-sm">Logbook Kosong</p>
+<p class="font-body-sm text-on-surface-variant text-xs">Tidak ada pengisian selama 4 hari berturut-turut.</p>
+</div>
+</div>
+</div>
+<div class="pl-2 pt-2 mt-auto border-t border-border-subtle flex justify-between items-center">
+<div class="font-body-sm text-on-surface-variant text-xs">
+            Dosen: <span class="font-medium text-on-surface">Dr. Budi Santoso</span>
+</div>
+<div class="flex gap-2">
+<button class="flex items-center justify-center w-8 h-8 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface transition-colors" title="Lihat Detail">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+</button>
+<button class="flex items-center justify-center w-8 h-8 rounded-lg bg-[#25D366]/10 hover:bg-[#25D366]/20 text-[#075E54] transition-colors" title="Hubungi WhatsApp">
+<!-- Using generic chat icon for WA -->
+<span class="material-symbols-outlined text-[18px]">chat</span>
+</button>
+<button class="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-primary hover:bg-primary/90 text-on-primary font-label-md text-xs transition-colors shadow-sm">
+              Tindak Lanjut
+            </button>
+</div>
+</div>
+</div>
+<!-- Student Card 2 (Medium Risk) -->
+<div class="bg-surface-container-lowest border border-border-subtle p-5 rounded-xl flex flex-col gap-4 hover:shadow-md transition-shadow relative overflow-hidden group">
+<div class="absolute left-0 top-0 bottom-0 w-1.5 bg-status-warning"></div>
+<div class="flex justify-between items-start pl-2">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full overflow-hidden bg-surface-container-high border-2 border-surface-container">
+<img class="w-full h-full object-cover" data-alt="Professional portrait of a female midwifery student, natural lighting, looking composed, high resolution, corporate modern aesthetic" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCYesL6qgwnEBLtCBzv8Cf8ezuR0wsetUnvBuH9qEtgw81p06SkhKxB7YRV36N52_SfXyn6PEBFRWgBER1EkLoQfYueojnWSOniPtClGigLGyRd5pLKb3DB_vKMUnjNQVAlrNnx01Wmnv1CyIkI65c9p94teWbfktxjNimy0ULyCTh6v25NNvbwdLYgvv3_t_6bGECKowOcihp0zsvO6pmvgMYy6kv1zMj9GqkRS26BRe9cZsWqBsMB"/>
+</div>
+<div>
+<h4 class="font-headline-sm text-on-surface font-semibold">Siti Nurhaliza</h4>
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="font-code-sm bg-surface-container px-1.5 py-0.5 rounded text-xs">NIM: 10293848</span>
+<span class="font-body-sm">•</span>
+<span class="font-body-sm">D3 Kebidanan</span>
+</div>
+</div>
+</div>
+<span class="bg-[#FEF3C7] text-[#92400E] px-2.5 py-1 rounded-md font-label-md text-xs uppercase tracking-wider font-bold">Sedang</span>
+</div>
+<div class="pl-2 space-y-2 mt-2">
+<div class="flex items-start gap-2 bg-[#FEF3C7]/30 p-2 rounded-lg border border-status-warning/10">
+<span class="material-symbols-outlined text-[#B45309] text-[18px] mt-0.5">forum</span>
+<div>
+<p class="font-label-md text-on-surface text-sm">Belum Bimbingan</p>
+<p class="font-body-sm text-on-surface-variant text-xs">Lebih dari 1 minggu sejak bimbingan terakhir.</p>
+</div>
+</div>
+<div class="flex items-start gap-2 bg-[#FEF3C7]/30 p-2 rounded-lg border border-status-warning/10">
+<span class="material-symbols-outlined text-[#B45309] text-[18px] mt-0.5">menu_book</span>
+<div>
+<p class="font-label-md text-on-surface text-sm">Akurasi Logbook Rendah</p>
+<p class="font-body-sm text-on-surface-variant text-xs">Beberapa entri ditolak oleh pembimbing.</p>
+</div>
+</div>
+</div>
+<div class="pl-2 pt-2 mt-auto border-t border-border-subtle flex justify-between items-center">
+<div class="font-body-sm text-on-surface-variant text-xs">
+            Dosen: <span class="font-medium text-on-surface">Siti Aminah, M.Kep</span>
+</div>
+<div class="flex gap-2">
+<button class="flex items-center justify-center w-8 h-8 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface transition-colors" title="Lihat Detail">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+</button>
+<button class="flex items-center justify-center w-8 h-8 rounded-lg bg-[#25D366]/10 hover:bg-[#25D366]/20 text-[#075E54] transition-colors" title="Hubungi WhatsApp">
+<span class="material-symbols-outlined text-[18px]">chat</span>
+</button>
+<button class="flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-border-subtle hover:bg-surface-container text-on-surface font-label-md text-xs transition-colors shadow-sm">
+              Tindak Lanjut
+            </button>
+</div>
+</div>
+</div>
+<!-- Student Card 3 (High Risk) -->
+<div class="bg-surface-container-lowest border border-border-subtle p-5 rounded-xl flex flex-col gap-4 hover:shadow-md transition-shadow relative overflow-hidden group opacity-80 hover:opacity-100">
+<div class="absolute left-0 top-0 bottom-0 w-1.5 bg-error"></div>
+<div class="flex justify-between items-start pl-2">
+<div class="flex items-center gap-4">
+<div class="w-12 h-12 rounded-full overflow-hidden bg-surface-container-high border-2 border-surface-container flex items-center justify-center text-on-surface-variant font-headline-md">
+              RK
+            </div>
+<div>
+<h4 class="font-headline-sm text-on-surface font-semibold">Reza Kurniawan</h4>
+<div class="flex items-center gap-2 text-on-surface-variant">
+<span class="font-code-sm bg-surface-container px-1.5 py-0.5 rounded text-xs">NIM: 10293855</span>
+<span class="font-body-sm">•</span>
+<span class="font-body-sm">S1 Keperawatan</span>
+</div>
+</div>
+</div>
+<span class="bg-error-container text-on-error-container px-2.5 py-1 rounded-md font-label-md text-xs uppercase tracking-wider font-bold">Tinggi</span>
+</div>
+<div class="pl-2 space-y-2 mt-2">
+<div class="flex items-start gap-2 bg-error/5 p-2 rounded-lg border border-error/10">
+<span class="material-symbols-outlined text-error text-[18px] mt-0.5">co_present</span>
+<div>
+<p class="font-label-md text-on-surface text-sm">Kehadiran Kritis (72%)</p>
+<p class="font-body-sm text-on-surface-variant text-xs">Trend menurun dalam 2 minggu terakhir.</p>
+</div>
+</div>
+</div>
+<div class="pl-2 pt-2 mt-auto border-t border-border-subtle flex justify-between items-center">
+<div class="font-body-sm text-on-surface-variant text-xs">
+            Dosen: <span class="font-medium text-on-surface">Dr. Budi Santoso</span>
+</div>
+<div class="flex gap-2">
+<button class="flex items-center justify-center w-8 h-8 rounded-lg bg-surface-container hover:bg-surface-container-high text-on-surface transition-colors" title="Lihat Detail">
+<span class="material-symbols-outlined text-[18px]">visibility</span>
+</button>
+<button class="flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-primary hover:bg-primary/90 text-on-primary font-label-md text-xs transition-colors shadow-sm">
+              Tindak Lanjut
+            </button>
+</div>
+</div>
+</div>
+</div>
+<!-- Pagination -->
+<div class="p-4 border-t border-border-subtle bg-surface-container-lowest flex justify-between items-center">
+<span class="font-body-sm text-on-surface-variant">Menampilkan 1-3 dari 8 mahasiswa</span>
+<div class="flex gap-1">
+<button class="w-8 h-8 rounded border border-border-subtle flex items-center justify-center text-outline disabled:opacity-50" disabled="">
+<span class="material-symbols-outlined text-[18px]">chevron_left</span>
+</button>
+<button class="w-8 h-8 rounded bg-primary text-on-primary flex items-center justify-center font-label-md text-sm">1</button>
+<button class="w-8 h-8 rounded border border-border-subtle hover:bg-surface-container flex items-center justify-center font-label-md text-sm text-on-surface">2</button>
+<button class="w-8 h-8 rounded border border-border-subtle hover:bg-surface-container flex items-center justify-center font-label-md text-sm text-on-surface">3</button>
+<button class="w-8 h-8 rounded border border-border-subtle hover:bg-surface-container flex items-center justify-center text-on-surface">
+<span class="material-symbols-outlined text-[18px]">chevron_right</span>
+</button>
+</div>
+</div>
+</div>
+</div></main></div></body></html>
